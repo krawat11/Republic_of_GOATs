@@ -19,7 +19,7 @@ import { useViewer } from "../site/ViewerContext";
  * sheet. When they come back signed in (and after the first-sign-up Rulebook, if it shows) the
  * draft is submitted automatically. Losing what someone typed here is the costliest drop-off.
  */
-type Draft = { text: string; argument: string; answerId?: string; entityId?: string };
+type Draft = { text: string; argument: string; answerId?: string; entityId?: string; confirmNew?: boolean };
 const draftKey = (slug: string) => `goats:draft:${slug}`;
 const CASE_MIN = 80;
 
@@ -65,6 +65,7 @@ export function VoteBox({ pollSlug, question, voters }: { pollSlug: string; ques
           text: draft.text,
           answerId: draft.answerId,
           entityId: draft.entityId,
+          confirmNew: draft.confirmNew,
           argument: draft.argument.trim() || undefined,
         });
         setResult(r);
@@ -183,9 +184,21 @@ export function VoteBox({ pollSlug, question, voters }: { pollSlug: string; ques
               </li>
             ))}
           </ul>
-          <button type="button" className="mt-3 font-semibold underline underline-offset-2" onClick={() => setResult(null)}>
-            Edit my answer
-          </button>
+          <div className="mt-3 flex flex-wrap items-center gap-4">
+            {choices.kind === "did_you_mean" && (
+              <button
+                type="button"
+                disabled={pending}
+                className={button("paper", "sm")}
+                onClick={() => submit({ text, argument, confirmNew: true })}
+              >
+                No, add &ldquo;{text.trim()}&rdquo;
+              </button>
+            )}
+            <button type="button" className="font-semibold underline underline-offset-2" onClick={() => setResult(null)}>
+              Edit my answer
+            </button>
+          </div>
         </div>
       )}
 
