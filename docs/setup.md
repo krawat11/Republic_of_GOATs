@@ -1,0 +1,73 @@
+# Setup: accounts and keys for Gate A
+
+Gate A needs Google sign-in working on a Vercel preview. That takes four free accounts and about
+30 minutes. Keys go straight into Supabase, Vercel and GitHub settings. **Never paste a key into
+the repo or into chat.**
+
+## 1. Supabase project
+
+1. Sign in at [supabase.com](https://supabase.com) with GitHub. New project:
+   name `republic-of-goats`, a strong database password (save it in your password manager),
+   region closest to most early voters (for a global audience, `us-east-1` or `eu-west-2`).
+2. Note the **project ref**: the `xxxx` in `https://xxxx.supabase.co`. This one is not secret.
+3. Project Settings > API keys: you will copy the **publishable** key and the **secret** key in step 4.
+4. Connect (top bar) > ORMs or Connection string > **Transaction pooler** (port 6543). This is `DATABASE_URL`.
+5. Authentication > URL Configuration:
+   - Site URL: `https://republicofgoats.com`
+   - Redirect URLs: add `http://localhost:3000/**`, `https://*-krawat11s-projects.vercel.app/**`
+     (use the preview domain Vercel shows you if it differs) and `https://republicofgoats.com/**`
+
+## 2. Google sign-in
+
+1. [console.cloud.google.com](https://console.cloud.google.com) > new project `Republic of GOATs`.
+2. APIs & Services > OAuth consent screen (Google Auth Platform): External, app name
+   `Republic of GOATs`, your support email, authorised domains `republicofgoats.com` and
+   `supabase.co`. Scopes: `openid`, `email`, `profile` only. Publish the app (testing mode only
+   lets listed test users sign in).
+3. Credentials > Create credentials > OAuth client ID > Web application.
+   - Authorised JavaScript origins: `https://republicofgoats.com`, `http://localhost:3000`
+   - Authorised redirect URI: `https://<project-ref>.supabase.co/auth/v1/callback`
+4. Copy the client ID and secret into Supabase > Authentication > Sign In / Providers > Google,
+   and enable it. They stay in Supabase; the app never sees them.
+
+## 3. Vercel
+
+1. [vercel.com](https://vercel.com) > Add New > Project > import `krawat11/Republic_of_GOATs`.
+   Framework: Next.js. No build settings to change.
+2. Settings > Environment Variables, for Production and Preview:
+
+   | Name | Value |
+   | --- | --- |
+   | `NEXT_PUBLIC_SUPABASE_URL` | `https://<project-ref>.supabase.co` |
+   | `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` | the publishable key |
+   | `SUPABASE_SECRET_KEY` | the secret key (mark as Sensitive) |
+   | `DATABASE_URL` | the transaction pooler string with your password (Sensitive) |
+   | `NEXT_PUBLIC_SITE_URL` | `https://republicofgoats.com` |
+
+3. Domains: add `republicofgoats.com` and follow Vercel's DNS steps at your registrar.
+
+## 4. Apply the schema
+
+Easiest: step 5, then re-run the "Deploy migrations" workflow from the Actions tab.
+By hand instead: `npx supabase link --project-ref <ref>` then `npx supabase db push`.
+
+## 5. GitHub settings
+
+1. Settings > Secrets and variables > Actions > New repository secret, three times:
+   - `SUPABASE_ACCESS_TOKEN`: from supabase.com > Account > Access Tokens
+   - `SUPABASE_PROJECT_REF`: the project ref
+   - `SUPABASE_DB_PASSWORD`: the database password from step 1
+2. Settings > Branches > add a rule for `main`: require a pull request, require the
+   `Types, lint, tests, build` and `Migrations, RLS tests, schema drift` checks.
+
+## 6. Check Gate A
+
+Open the Vercel preview of the foundation PR, press **Register to vote**, continue with Google.
+You should land back on the home page showing `Voter #1 · @yourname`. Then, in Supabase > Table
+Editor > `users`, set your `role` to `owner`: that makes you the Speaker.
+
+## Later phases
+
+Anthropic API (Clerk, week 2), Inngest (Clerk, week 2), Upstash and Cloudflare Turnstile
+(Engine, week 8), Resend (email links, Gate C), Sentry and PostHog (week 8). The Lead will send
+steps for each when the stream that needs it starts.

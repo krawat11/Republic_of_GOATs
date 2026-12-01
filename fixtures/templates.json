@@ -1,0 +1,187 @@
+[
+  {
+    "key": "greatest-of-all-time",
+    "pattern": "Who is the greatest {0} of all time?",
+    "slots": [
+      {
+        "label": "who",
+        "min": 2,
+        "max": 40,
+        "example": "footballer"
+      }
+    ],
+    "example": "footballer"
+  },
+  {
+    "key": "greatest-from",
+    "pattern": "Who is the greatest {0} from {1}?",
+    "slots": [
+      {
+        "label": "who",
+        "min": 2,
+        "max": 40,
+        "example": "rapper"
+      },
+      {
+        "label": "place",
+        "min": 2,
+        "max": 40,
+        "example": "the UK"
+      }
+    ],
+    "example": "rapper / the UK"
+  },
+  {
+    "key": "best-of-all-time",
+    "pattern": "What is the best {0} of all time?",
+    "slots": [
+      {
+        "label": "thing",
+        "min": 2,
+        "max": 40,
+        "example": "video game"
+      }
+    ],
+    "example": "video game"
+  },
+  {
+    "key": "best-of-the-era",
+    "pattern": "What is the best {0} of the {1}?",
+    "slots": [
+      {
+        "label": "thing",
+        "min": 2,
+        "max": 40,
+        "example": "album"
+      },
+      {
+        "label": "era",
+        "min": 2,
+        "max": 40,
+        "example": "1990s"
+      }
+    ],
+    "example": "album / 1990s"
+  },
+  {
+    "key": "best-in-place",
+    "pattern": "What is the best {0} in {1}?",
+    "slots": [
+      {
+        "label": "thing",
+        "min": 2,
+        "max": 40,
+        "example": "biryani"
+      },
+      {
+        "label": "place",
+        "min": 2,
+        "max": 40,
+        "example": "Hyderabad"
+      }
+    ],
+    "example": "biryani / Hyderabad"
+  },
+  {
+    "key": "which-has-best",
+    "pattern": "Which {0} has the best {1}?",
+    "slots": [
+      {
+        "label": "kind",
+        "min": 2,
+        "max": 40,
+        "example": "city"
+      },
+      {
+        "label": "thing",
+        "min": 2,
+        "max": 40,
+        "example": "street food"
+      }
+    ],
+    "example": "city / street food"
+  },
+  {
+    "key": "best-for",
+    "pattern": "What is the best {0} for {1}?",
+    "slots": [
+      {
+        "label": "thing",
+        "min": 2,
+        "max": 40,
+        "example": "programming language"
+      },
+      {
+        "label": "who",
+        "min": 2,
+        "max": 40,
+        "example": "beginners"
+      }
+    ],
+    "example": "programming language / beginners"
+  },
+  {
+    "key": "greatest-by",
+    "pattern": "What is the greatest {0} by {1}?",
+    "slots": [
+      {
+        "label": "thing",
+        "min": 2,
+        "max": 40,
+        "example": "album"
+      },
+      {
+        "label": "by",
+        "min": 2,
+        "max": 40,
+        "example": "Radiohead"
+      }
+    ],
+    "example": "album / Radiohead"
+  },
+  {
+    "key": "most-influential",
+    "pattern": "Who is the most influential {0} of the {1}?",
+    "slots": [
+      {
+        "label": "who",
+        "min": 2,
+        "max": 40,
+        "example": "scientist"
+      },
+      {
+        "label": "era",
+        "min": 2,
+        "max": 40,
+        "example": "20th century"
+      }
+    ],
+    "example": "scientist / 20th century"
+  },
+  {
+    "key": "most-underrated",
+    "pattern": "What is the most underrated {0}?",
+    "slots": [
+      {
+        "label": "thing",
+        "min": 2,
+        "max": 40,
+        "example": "Pixar film"
+      }
+    ],
+    "example": "Pixar film"
+  },
+  {
+    "key": "most-overrated",
+    "pattern": "What is the most overrated {0}?",
+    "slots": [
+      {
+        "label": "thing",
+        "min": 2,
+        "max": 40,
+        "example": "tourist city"
+      }
+    ],
+    "example": "tourist city"
+  }
+]

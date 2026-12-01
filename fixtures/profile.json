@@ -1,0 +1,63 @@
+{
+  "username": "tiki_taka_tom",
+  "displayName": "Tom",
+  "voterNumber": 412,
+  "joinedAt": "2026-10-14T12:30:00.000Z",
+  "role": "voter",
+  "isFoundingVoter": true,
+  "stats": {
+    "votes": 58,
+    "pollsAsked": 3,
+    "secondsReceived": 517,
+    "votersOnMyPolls": 1640
+  },
+  "bestArgument": {
+    "id": "e044db5c-acc7-41e1-aed3-c45fa7472331",
+    "pollSlug": "greatest-footballer-of-all-time",
+    "author": {
+      "username": "tiki_taka_tom",
+      "voterNumber": 412
+    },
+    "answer": {
+      "answerId": "b37127c8-cd1e-4bed-a3fa-7ed38d8b1e0c",
+      "name": "Lionel Messi"
+    },
+    "switchedTo": null,
+    "kind": "case",
+    "body": "Eight Ballon d'Ors, a World Cup he dragged Argentina to at 35, and 91 goals in a calendar year. Nobody has been this good for this long while also being the best playmaker on the pitch.",
+    "updateNote": null,
+    "updateNoteAt": null,
+    "seconds": 412,
+    "authorVoice": 21.3,
+    "replyCount": 38,
+    "createdAt": "2026-11-11T09:11:00.000Z",
+    "editableUntil": "2026-11-11T09:26:00.000Z",
+    "secondedByMe": false,
+    "isMine": false,
+    "pollQuestion": "Who is the greatest footballer of all time?",
+    "pollPath": "/football/greatest-footballer-of-all-time"
+  },
+  "stamps": [
+    {
+      "categorySlug": "football",
+      "categoryName": "Football",
+      "firstVoteAt": "2026-10-14T12:31:00.000Z"
+    },
+    {
+      "categorySlug": "hip-hop",
+      "categoryName": "Hip-hop",
+      "firstVoteAt": "2026-10-20T19:02:00.000Z"
+    },
+    {
+      "categorySlug": "food",
+      "categoryName": "Food",
+      "firstVoteAt": "2026-11-03T07:45:00.000Z"
+    },
+    {
+      "categorySlug": "science",
+      "categoryName": "Science",
+      "firstVoteAt": "2026-11-21T22:10:00.000Z"
+    }
+  ],
+  "suspendedUntil": null
+}

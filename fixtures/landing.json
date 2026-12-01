@@ -1,0 +1,1090 @@
+{
+  "daily": [
+    {
+      "slug": "greatest-f1-driver-of-all-time",
+      "path": "/motorsport/greatest-f1-driver-of-all-time",
+      "question": "Who is the greatest F1 driver of all time?",
+      "category": {
+        "slug": "motorsport",
+        "name": "Motorsport",
+        "groupSlug": "sport"
+      },
+      "tier": "star",
+      "isDaily": true,
+      "top": [
+        {
+          "answerId": "3e20b91f-41b8-4e54-a314-f58cfd5a76e1",
+          "name": "Ayrton Senna",
+          "rank": 1,
+          "people": 719,
+          "weighted": 1008.7936,
+          "share": 0.34,
+          "headcountShare": 0.31
+        },
+        {
+          "answerId": "f4c137c1-3e93-4007-ac91-5bfae2920c7b",
+          "name": "Lewis Hamilton",
+          "rank": 2,
+          "people": 742,
+          "weighted": 860.4416,
+          "share": 0.29,
+          "headcountShare": 0.32
+        },
+        {
+          "answerId": "210843a5-f538-4b49-a8e1-ad54ee4ebc44",
+          "name": "Michael Schumacher",
+          "rank": 3,
+          "people": 580,
+          "weighted": 712.0896,
+          "share": 0.24,
+          "headcountShare": 0.25
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 2318,
+      "arguments": 164,
+      "badge": "daily",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "best-breakfast-in-the-world",
+      "path": "/food/best-breakfast-in-the-world",
+      "question": "What is the best breakfast in the world?",
+      "category": {
+        "slug": "food",
+        "name": "Food",
+        "groupSlug": "food-and-drink"
+      },
+      "tier": "niche",
+      "isDaily": true,
+      "top": [
+        {
+          "answerId": "a8ab9e84-3f70-43bd-a8f4-33e609eb52e2",
+          "name": "Full English",
+          "rank": 1,
+          "people": 400,
+          "weighted": 536.1664,
+          "share": 0.22,
+          "headcountShare": 0.21
+        },
+        {
+          "answerId": "5ea024f8-584c-4660-a23e-650f47bf122b",
+          "name": "Masala dosa",
+          "rank": 2,
+          "people": 343,
+          "weighted": 463.0528,
+          "share": 0.19,
+          "headcountShare": 0.18
+        },
+        {
+          "answerId": "4fb9f2f7-b55d-4352-a24f-21a150f01e13",
+          "name": "Shakshuka",
+          "rank": 3,
+          "people": 286,
+          "weighted": 341.1968,
+          "share": 0.14,
+          "headcountShare": 0.15
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 1904,
+      "arguments": 97,
+      "badge": "daily",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    }
+  ],
+  "neckAndNeck": [
+    {
+      "slug": "greatest-basketball-player-of-all-time",
+      "path": "/basketball/greatest-basketball-player-of-all-time",
+      "question": "Who is the greatest basketball player of all time?",
+      "category": {
+        "slug": "basketball",
+        "name": "Basketball",
+        "groupSlug": "sport"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "f4613c91-0b1e-47b7-a163-cd56d4c698ec",
+          "name": "Michael Jordan",
+          "rank": 1,
+          "people": 7459,
+          "weighted": 9882.7264,
+          "share": 0.412,
+          "headcountShare": 0.398
+        },
+        {
+          "answerId": "b8effc29-360b-4cfa-acf9-f134aefe307a",
+          "name": "LeBron James",
+          "rank": 2,
+          "people": 7590,
+          "weighted": 9498.9312,
+          "share": 0.396,
+          "headcountShare": 0.405
+        },
+        {
+          "answerId": "5159763e-c5d1-483f-ad06-dd3245222b8c",
+          "name": "Kareem Abdul-Jabbar",
+          "rank": 3,
+          "people": 1574,
+          "weighted": 1942.9632,
+          "share": 0.081,
+          "headcountShare": 0.084
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 18740,
+      "arguments": 1408,
+      "badge": "neck_and_neck",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-rapper-of-all-time",
+      "path": "/hip-hop/greatest-rapper-of-all-time",
+      "question": "Who is the greatest rapper of all time?",
+      "category": {
+        "slug": "hip-hop",
+        "name": "Hip-hop",
+        "groupSlug": "music"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "9bb4d1b6-dc7a-433b-a37d-372b8cf79255",
+          "name": "Kendrick Lamar",
+          "rank": 1,
+          "people": 4873,
+          "weighted": 6804.48,
+          "share": 0.24,
+          "headcountShare": 0.22
+        },
+        {
+          "answerId": "031ac41e-13ba-4892-af13-314aff9f7e17",
+          "name": "Eminem",
+          "rank": 2,
+          "people": 5759,
+          "weighted": 6549.312,
+          "share": 0.231,
+          "headcountShare": 0.26
+        },
+        {
+          "answerId": "93e39d9b-eda3-4348-a9c8-a16f2434461d",
+          "name": "Tupac Shakur",
+          "rank": 3,
+          "people": 3987,
+          "weighted": 5386.88,
+          "share": 0.19,
+          "headcountShare": 0.18
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 22150,
+      "arguments": 2210,
+      "badge": "neck_and_neck",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-building-of-all-time",
+      "path": "/architecture/greatest-building-of-all-time",
+      "question": "What is the greatest building of all time?",
+      "category": {
+        "slug": "architecture",
+        "name": "Architecture",
+        "groupSlug": "places"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "0d418dc8-89a9-40e8-aa1c-4d5692c3d59f",
+          "name": "Hagia Sophia",
+          "rank": 1,
+          "people": 528,
+          "weighted": 755.136,
+          "share": 0.19,
+          "headcountShare": 0.17
+        },
+        {
+          "answerId": "97ebd5d8-7761-4c93-a393-57a48bbc489f",
+          "name": "Taj Mahal",
+          "rank": 2,
+          "people": 621,
+          "weighted": 715.392,
+          "share": 0.18,
+          "headcountShare": 0.2
+        },
+        {
+          "answerId": "3b020400-8b38-4c56-a17f-c5ad4141b119",
+          "name": "Sagrada Família",
+          "rank": 3,
+          "people": 435,
+          "weighted": 596.16,
+          "share": 0.15,
+          "headcountShare": 0.14
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 3105,
+      "arguments": 210,
+      "badge": "neck_and_neck",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    }
+  ],
+  "trending": [
+    {
+      "slug": "greatest-footballer-of-all-time",
+      "path": "/football/greatest-footballer-of-all-time",
+      "question": "Who is the greatest footballer of all time?",
+      "category": {
+        "slug": "football",
+        "name": "Football",
+        "groupSlug": "sport"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "b37127c8-cd1e-4bed-a3fa-7ed38d8b1e0c",
+          "name": "Lionel Messi",
+          "rank": 1,
+          "people": 14502,
+          "weighted": 20094.4,
+          "share": 0.38,
+          "headcountShare": 0.352
+        },
+        {
+          "answerId": "44245fd6-b25b-40d2-ae83-8933c26a5758",
+          "name": "Cristiano Ronaldo",
+          "rank": 2,
+          "people": 11989,
+          "weighted": 14277.6,
+          "share": 0.27,
+          "headcountShare": 0.291
+        },
+        {
+          "answerId": "f747d2b1-ac1d-4732-a904-59ce1f4ef7df",
+          "name": "Pelé",
+          "rank": 3,
+          "people": 7045,
+          "weighted": 9518.4,
+          "share": 0.18,
+          "headcountShare": 0.171
+        }
+      ],
+      "answersInRunning": 20,
+      "voters": 41200,
+      "arguments": 3120,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-film-of-all-time",
+      "path": "/movies/greatest-film-of-all-time",
+      "question": "What is the greatest film of all time?",
+      "category": {
+        "slug": "movies",
+        "name": "Movies",
+        "groupSlug": "film-and-tv"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "33ba2c89-5c42-4e65-a1ce-939a5f702246",
+          "name": "The Godfather",
+          "rank": 1,
+          "people": 3080,
+          "weighted": 4140.0576,
+          "share": 0.21,
+          "headcountShare": 0.2
+        },
+        {
+          "answerId": "61ca1efa-626b-4ea8-a837-50f7ba05ac0c",
+          "name": "The Shawshank Redemption",
+          "rank": 2,
+          "people": 2926,
+          "weighted": 3351.4752,
+          "share": 0.17,
+          "headcountShare": 0.19
+        },
+        {
+          "answerId": "28f8e2a7-8c69-48c5-a0a7-342bb1c4b8d1",
+          "name": "2001: A Space Odyssey",
+          "rank": 3,
+          "people": 1232,
+          "weighted": 1774.3104,
+          "share": 0.09,
+          "headcountShare": 0.08
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 15402,
+      "arguments": 1288,
+      "badge": "new_number_one",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-video-game-of-all-time",
+      "path": "/video-games/greatest-video-game-of-all-time",
+      "question": "What is the greatest video game of all time?",
+      "category": {
+        "slug": "video-games",
+        "name": "Video games",
+        "groupSlug": "games"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "bc0cbb17-744f-4753-ac59-2dbfb1bbec85",
+          "name": "The Legend of Zelda: Ocarina of Time",
+          "rank": 1,
+          "people": 1812,
+          "weighted": 2473.3696,
+          "share": 0.16,
+          "headcountShare": 0.15
+        },
+        {
+          "answerId": "65629ab7-ee9c-4682-abaa-95545548b622",
+          "name": "Minecraft",
+          "rank": 2,
+          "people": 1932,
+          "weighted": 2009.6128,
+          "share": 0.13,
+          "headcountShare": 0.16
+        },
+        {
+          "answerId": "90f92857-ad5b-4db1-a354-1a83ba805ca9",
+          "name": "The Witcher 3",
+          "rank": 3,
+          "people": 1208,
+          "weighted": 1700.4416,
+          "share": 0.11,
+          "headcountShare": 0.1
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 12077,
+      "arguments": 940,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "best-city-in-the-world-to-live-in",
+      "path": "/cities-and-travel/best-city-in-the-world-to-live-in",
+      "question": "What is the best city in the world to live in?",
+      "category": {
+        "slug": "cities-and-travel",
+        "name": "Cities and travel",
+        "groupSlug": "places"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "afc18787-d8af-4862-a93c-fcb79cd33c27",
+          "name": "Tokyo",
+          "rank": 1,
+          "people": 1272,
+          "weighted": 1723.392,
+          "share": 0.18,
+          "headcountShare": 0.17
+        },
+        {
+          "answerId": "7c7d84b8-9a0f-4a49-a3fb-337dccd38b1d",
+          "name": "Copenhagen",
+          "rank": 2,
+          "people": 823,
+          "weighted": 1148.928,
+          "share": 0.12,
+          "headcountShare": 0.11
+        },
+        {
+          "answerId": "2b466724-09d1-42e2-ad6f-19caabab9107",
+          "name": "Melbourne",
+          "rank": 3,
+          "people": 748,
+          "weighted": 957.44,
+          "share": 0.1,
+          "headcountShare": 0.1
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 7480,
+      "arguments": 655,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    }
+  ],
+  "movers": [
+    {
+      "slug": "greatest-film-of-all-time",
+      "path": "/movies/greatest-film-of-all-time",
+      "question": "What is the greatest film of all time?",
+      "category": {
+        "slug": "movies",
+        "name": "Movies",
+        "groupSlug": "film-and-tv"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "33ba2c89-5c42-4e65-a1ce-939a5f702246",
+          "name": "The Godfather",
+          "rank": 1,
+          "people": 3080,
+          "weighted": 4140.0576,
+          "share": 0.21,
+          "headcountShare": 0.2
+        },
+        {
+          "answerId": "61ca1efa-626b-4ea8-a837-50f7ba05ac0c",
+          "name": "The Shawshank Redemption",
+          "rank": 2,
+          "people": 2926,
+          "weighted": 3351.4752,
+          "share": 0.17,
+          "headcountShare": 0.19
+        },
+        {
+          "answerId": "28f8e2a7-8c69-48c5-a0a7-342bb1c4b8d1",
+          "name": "2001: A Space Odyssey",
+          "rank": 3,
+          "people": 1232,
+          "weighted": 1774.3104,
+          "share": 0.09,
+          "headcountShare": 0.08
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 15402,
+      "arguments": 1288,
+      "badge": "new_number_one",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-scientist-of-all-time",
+      "path": "/science/greatest-scientist-of-all-time",
+      "question": "Who is the greatest scientist of all time?",
+      "category": {
+        "slug": "science",
+        "name": "Science",
+        "groupSlug": "science-and-tech"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "f9c51f67-873a-4c8a-a00a-9c63d9e551a1",
+          "name": "Isaac Newton",
+          "rank": 1,
+          "people": 2466,
+          "weighted": 3261.696,
+          "share": 0.31,
+          "headcountShare": 0.3
+        },
+        {
+          "answerId": "2c64008c-5da3-4620-a1aa-bbb075df387d",
+          "name": "Albert Einstein",
+          "rank": 2,
+          "people": 2548,
+          "weighted": 3051.264,
+          "share": 0.29,
+          "headcountShare": 0.31
+        },
+        {
+          "answerId": "d5650cc3-bd86-435a-ab44-7dc5dac03191",
+          "name": "Marie Curie",
+          "rank": 3,
+          "people": 986,
+          "weighted": 1262.592,
+          "share": 0.12,
+          "headcountShare": 0.12
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 8220,
+      "arguments": 590,
+      "badge": "new_number_one",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-novel-of-all-time",
+      "path": "/books/greatest-novel-of-all-time",
+      "question": "What is the greatest novel of all time?",
+      "category": {
+        "slug": "books",
+        "name": "Books",
+        "groupSlug": "books"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "78d12914-fda8-403a-ab3e-7c80b0da0f56",
+          "name": "One Hundred Years of Solitude",
+          "rank": 1,
+          "people": 637,
+          "weighted": 951.552,
+          "share": 0.14,
+          "headcountShare": 0.12
+        },
+        {
+          "answerId": "3b135cd0-465d-4cdc-a100-c26188c901fa",
+          "name": "Crime and Punishment",
+          "rank": 2,
+          "people": 637,
+          "weighted": 815.616,
+          "share": 0.12,
+          "headcountShare": 0.12
+        },
+        {
+          "answerId": "8d810e4d-3bdf-4cba-ad45-fcca3ceadfe6",
+          "name": "Pride and Prejudice",
+          "rank": 3,
+          "people": 690,
+          "weighted": 747.648,
+          "share": 0.11,
+          "headcountShare": 0.13
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 5310,
+      "arguments": 488,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    }
+  ],
+  "mostVoted": [
+    {
+      "slug": "greatest-footballer-of-all-time",
+      "path": "/football/greatest-footballer-of-all-time",
+      "question": "Who is the greatest footballer of all time?",
+      "category": {
+        "slug": "football",
+        "name": "Football",
+        "groupSlug": "sport"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "b37127c8-cd1e-4bed-a3fa-7ed38d8b1e0c",
+          "name": "Lionel Messi",
+          "rank": 1,
+          "people": 14502,
+          "weighted": 20094.4,
+          "share": 0.38,
+          "headcountShare": 0.352
+        },
+        {
+          "answerId": "44245fd6-b25b-40d2-ae83-8933c26a5758",
+          "name": "Cristiano Ronaldo",
+          "rank": 2,
+          "people": 11989,
+          "weighted": 14277.6,
+          "share": 0.27,
+          "headcountShare": 0.291
+        },
+        {
+          "answerId": "f747d2b1-ac1d-4732-a904-59ce1f4ef7df",
+          "name": "Pelé",
+          "rank": 3,
+          "people": 7045,
+          "weighted": 9518.4,
+          "share": 0.18,
+          "headcountShare": 0.171
+        }
+      ],
+      "answersInRunning": 20,
+      "voters": 41200,
+      "arguments": 3120,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-rapper-of-all-time",
+      "path": "/hip-hop/greatest-rapper-of-all-time",
+      "question": "Who is the greatest rapper of all time?",
+      "category": {
+        "slug": "hip-hop",
+        "name": "Hip-hop",
+        "groupSlug": "music"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "9bb4d1b6-dc7a-433b-a37d-372b8cf79255",
+          "name": "Kendrick Lamar",
+          "rank": 1,
+          "people": 4873,
+          "weighted": 6804.48,
+          "share": 0.24,
+          "headcountShare": 0.22
+        },
+        {
+          "answerId": "031ac41e-13ba-4892-af13-314aff9f7e17",
+          "name": "Eminem",
+          "rank": 2,
+          "people": 5759,
+          "weighted": 6549.312,
+          "share": 0.231,
+          "headcountShare": 0.26
+        },
+        {
+          "answerId": "93e39d9b-eda3-4348-a9c8-a16f2434461d",
+          "name": "Tupac Shakur",
+          "rank": 3,
+          "people": 3987,
+          "weighted": 5386.88,
+          "share": 0.19,
+          "headcountShare": 0.18
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 22150,
+      "arguments": 2210,
+      "badge": "neck_and_neck",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-basketball-player-of-all-time",
+      "path": "/basketball/greatest-basketball-player-of-all-time",
+      "question": "Who is the greatest basketball player of all time?",
+      "category": {
+        "slug": "basketball",
+        "name": "Basketball",
+        "groupSlug": "sport"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "f4613c91-0b1e-47b7-a163-cd56d4c698ec",
+          "name": "Michael Jordan",
+          "rank": 1,
+          "people": 7459,
+          "weighted": 9882.7264,
+          "share": 0.412,
+          "headcountShare": 0.398
+        },
+        {
+          "answerId": "b8effc29-360b-4cfa-acf9-f134aefe307a",
+          "name": "LeBron James",
+          "rank": 2,
+          "people": 7590,
+          "weighted": 9498.9312,
+          "share": 0.396,
+          "headcountShare": 0.405
+        },
+        {
+          "answerId": "5159763e-c5d1-483f-ad06-dd3245222b8c",
+          "name": "Kareem Abdul-Jabbar",
+          "rank": 3,
+          "people": 1574,
+          "weighted": 1942.9632,
+          "share": 0.081,
+          "headcountShare": 0.084
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 18740,
+      "arguments": 1408,
+      "badge": "neck_and_neck",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-film-of-all-time",
+      "path": "/movies/greatest-film-of-all-time",
+      "question": "What is the greatest film of all time?",
+      "category": {
+        "slug": "movies",
+        "name": "Movies",
+        "groupSlug": "film-and-tv"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "33ba2c89-5c42-4e65-a1ce-939a5f702246",
+          "name": "The Godfather",
+          "rank": 1,
+          "people": 3080,
+          "weighted": 4140.0576,
+          "share": 0.21,
+          "headcountShare": 0.2
+        },
+        {
+          "answerId": "61ca1efa-626b-4ea8-a837-50f7ba05ac0c",
+          "name": "The Shawshank Redemption",
+          "rank": 2,
+          "people": 2926,
+          "weighted": 3351.4752,
+          "share": 0.17,
+          "headcountShare": 0.19
+        },
+        {
+          "answerId": "28f8e2a7-8c69-48c5-a0a7-342bb1c4b8d1",
+          "name": "2001: A Space Odyssey",
+          "rank": 3,
+          "people": 1232,
+          "weighted": 1774.3104,
+          "share": 0.09,
+          "headcountShare": 0.08
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 15402,
+      "arguments": 1288,
+      "badge": "new_number_one",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-football-club-of-all-time",
+      "path": "/football/greatest-football-club-of-all-time",
+      "question": "What is the greatest football club of all time?",
+      "category": {
+        "slug": "football",
+        "name": "Football",
+        "groupSlug": "sport"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "da0cd926-0cbe-4101-a5f3-fa881ed55ad1",
+          "name": "Real Madrid",
+          "rank": 1,
+          "people": 4767,
+          "weighted": 6460.416,
+          "share": 0.36,
+          "headcountShare": 0.34
+        },
+        {
+          "answerId": "b70e5338-45bc-4685-add8-987b73d72750",
+          "name": "FC Barcelona",
+          "rank": 2,
+          "people": 3225,
+          "weighted": 3948.032,
+          "share": 0.22,
+          "headcountShare": 0.23
+        },
+        {
+          "answerId": "79b4c322-ddae-48b6-abac-9ec1726c077d",
+          "name": "Manchester United",
+          "rank": 3,
+          "people": 1963,
+          "weighted": 2332.928,
+          "share": 0.13,
+          "headcountShare": 0.14
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 14020,
+      "arguments": 1150,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-video-game-of-all-time",
+      "path": "/video-games/greatest-video-game-of-all-time",
+      "question": "What is the greatest video game of all time?",
+      "category": {
+        "slug": "video-games",
+        "name": "Video games",
+        "groupSlug": "games"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "bc0cbb17-744f-4753-ac59-2dbfb1bbec85",
+          "name": "The Legend of Zelda: Ocarina of Time",
+          "rank": 1,
+          "people": 1812,
+          "weighted": 2473.3696,
+          "share": 0.16,
+          "headcountShare": 0.15
+        },
+        {
+          "answerId": "65629ab7-ee9c-4682-abaa-95545548b622",
+          "name": "Minecraft",
+          "rank": 2,
+          "people": 1932,
+          "weighted": 2009.6128,
+          "share": 0.13,
+          "headcountShare": 0.16
+        },
+        {
+          "answerId": "90f92857-ad5b-4db1-a354-1a83ba805ca9",
+          "name": "The Witcher 3",
+          "rank": 3,
+          "people": 1208,
+          "weighted": 1700.4416,
+          "share": 0.11,
+          "headcountShare": 0.1
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 12077,
+      "arguments": 940,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-rock-band-of-all-time",
+      "path": "/rock/greatest-rock-band-of-all-time",
+      "question": "What is the greatest rock band of all time?",
+      "category": {
+        "slug": "rock",
+        "name": "Rock",
+        "groupSlug": "music"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "b828e904-28f4-4621-aa76-465dcde0e5f3",
+          "name": "The Beatles",
+          "rank": 1,
+          "people": 3416,
+          "weighted": 4654.848,
+          "share": 0.33,
+          "headcountShare": 0.31
+        },
+        {
+          "answerId": "56edbb19-a113-4df8-a310-3a773183fe69",
+          "name": "Led Zeppelin",
+          "rank": 2,
+          "people": 2755,
+          "weighted": 3385.344,
+          "share": 0.24,
+          "headcountShare": 0.25
+        },
+        {
+          "answerId": "ec268e3d-a111-444f-a5bc-ccb817826385",
+          "name": "Queen",
+          "rank": 3,
+          "people": 1984,
+          "weighted": 2397.952,
+          "share": 0.17,
+          "headcountShare": 0.18
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 11020,
+      "arguments": 860,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-mens-tennis-player-of-all-time",
+      "path": "/tennis/greatest-mens-tennis-player-of-all-time",
+      "question": "Who is the greatest men's tennis player of all time?",
+      "category": {
+        "slug": "tennis",
+        "name": "Tennis",
+        "groupSlug": "sport"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "16ea7fe3-a347-45ac-a56f-485b4d5370b7",
+          "name": "Novak Djokovic",
+          "rank": 1,
+          "people": 4071,
+          "weighted": 5592.576,
+          "share": 0.44,
+          "headcountShare": 0.41
+        },
+        {
+          "answerId": "bbe81c70-25ab-4529-ac66-3706545fb69f",
+          "name": "Roger Federer",
+          "rank": 2,
+          "people": 3575,
+          "weighted": 4194.432,
+          "share": 0.33,
+          "headcountShare": 0.36
+        },
+        {
+          "answerId": "cdc4d568-fe40-423a-a6c4-3042761114f6",
+          "name": "Rafael Nadal",
+          "rank": 3,
+          "people": 1986,
+          "weighted": 2414.976,
+          "share": 0.19,
+          "headcountShare": 0.2
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 9930,
+      "arguments": 702,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    }
+  ],
+  "forYou": [
+    {
+      "slug": "greatest-centre-back-of-all-time",
+      "path": "/football/greatest-centre-back-of-all-time",
+      "question": "Who is the greatest centre-back of all time?",
+      "category": {
+        "slug": "football",
+        "name": "Football",
+        "groupSlug": "sport"
+      },
+      "tier": "niche",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "e56c2adf-b5d4-4498-abd4-a4d8746bf95e",
+          "name": "Paolo Maldini",
+          "rank": 1,
+          "people": 9,
+          "weighted": 12.865,
+          "share": 0.31,
+          "headcountShare": 0.265
+        },
+        {
+          "answerId": "a63cdc46-3a01-48b7-aa35-ca91662e4f1a",
+          "name": "Franz Beckenbauer",
+          "rank": 2,
+          "people": 7,
+          "weighted": 9.13,
+          "share": 0.22,
+          "headcountShare": 0.206
+        },
+        {
+          "answerId": "9508a740-14ee-41e7-a985-0b40ca68d2ca",
+          "name": "Franco Baresi",
+          "rank": 3,
+          "people": 5,
+          "weighted": 6.225,
+          "share": 0.15,
+          "headcountShare": 0.147
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 34,
+      "arguments": 6,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-football-manager-of-all-time",
+      "path": "/football/greatest-football-manager-of-all-time",
+      "question": "Who is the greatest football manager of all time?",
+      "category": {
+        "slug": "football",
+        "name": "Football",
+        "groupSlug": "sport"
+      },
+      "tier": "niche",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "f80dc1e0-72f7-44c9-aeeb-850e31eedb5a",
+          "name": "Alex Ferguson",
+          "rank": 1,
+          "people": 400,
+          "weighted": 544.896,
+          "share": 0.33,
+          "headcountShare": 0.31
+        },
+        {
+          "answerId": "7cd77451-29e6-4040-afc5-fd286478ffb8",
+          "name": "Pep Guardiola",
+          "rank": 2,
+          "people": 413,
+          "weighted": 495.36,
+          "share": 0.3,
+          "headcountShare": 0.32
+        },
+        {
+          "answerId": "928006a2-d46f-428a-a860-110562e6bb9f",
+          "name": "Johan Cruyff",
+          "rank": 3,
+          "people": 129,
+          "weighted": 181.632,
+          "share": 0.11,
+          "headcountShare": 0.1
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 1290,
+      "arguments": 77,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-world-cup-team-of-all-time",
+      "path": "/football/greatest-world-cup-team-of-all-time",
+      "question": "What is the greatest World Cup team of all time?",
+      "category": {
+        "slug": "football",
+        "name": "Football",
+        "groupSlug": "sport"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "a88ede70-6e25-4e2a-a04e-9adf374dfe38",
+          "name": "Brazil 1970",
+          "rank": 1,
+          "people": 2297,
+          "weighted": 3171.8912,
+          "share": 0.41,
+          "headcountShare": 0.38
+        },
+        {
+          "answerId": "d1d9316a-b27b-49df-ab5d-defb9dd579d1",
+          "name": "Spain 2010",
+          "rank": 2,
+          "people": 1088,
+          "weighted": 1315.1744,
+          "share": 0.17,
+          "headcountShare": 0.18
+        },
+        {
+          "answerId": "e6ba1593-344d-4d47-ae63-e0deca0e43c0",
+          "name": "Argentina 2022",
+          "rank": 3,
+          "people": 1027,
+          "weighted": 1083.0848,
+          "share": 0.14,
+          "headcountShare": 0.17
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 6044,
+      "arguments": 512,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "best-football-kit-design-of-all-time",
+      "path": "/football/best-football-kit-design-of-all-time",
+      "question": "What is the best football kit design of all time?",
+      "category": {
+        "slug": "football",
+        "name": "Football",
+        "groupSlug": "sport"
+      },
+      "tier": "niche",
+      "isDaily": false,
+      "top": [],
+      "answersInRunning": 0,
+      "voters": 0,
+      "arguments": 0,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    }
+  ]
+}
