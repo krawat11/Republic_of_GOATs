@@ -23,7 +23,7 @@ export function AccountNav() {
         <button type="button" className="hidden font-medium hover:underline min-[821px]:inline" onClick={() => openSheet({ reason: "Welcome back. Sign in to vote." })}>
           {lexicon.signIn}
         </button>
-        <button type="button" className={button("lilac")} onClick={() => openSheet()}>
+        <button type="button" className={button("lilac", "md", "max-[600px]:px-3 max-[600px]:text-[15px]")} onClick={() => openSheet()}>
           Get your passport
         </button>
       </div>
@@ -31,7 +31,7 @@ export function AccountNav() {
   }
   return (
     <details className="group relative">
-      <summary className={button("lilac", "md", "list-none [&::-webkit-details-marker]:hidden")}>
+      <summary className={button("lilac", "md", "list-none max-[600px]:px-3 max-[600px]:text-[15px] [&::-webkit-details-marker]:hidden")}>
         <span className="num">Voter #{voterNo(viewer.voterNumber)}</span>
         <span aria-hidden="true" className="text-xs transition-transform group-open:rotate-180">
           ▾

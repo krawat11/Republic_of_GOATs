@@ -121,7 +121,7 @@ export function RulebookLink({ className }: { className?: string }) {
       onClick={open}
       aria-haspopup="dialog"
       className={cx(
-        "inline-flex items-center gap-2 rounded-full border-[1.5px] border-coral bg-transparent px-[14px] py-2 font-semibold text-ink hover:bg-coral-wash",
+        "inline-flex items-center gap-2 rounded-full border-[1.5px] border-coral bg-transparent px-[14px] py-2 max-[600px]:px-3 font-semibold text-ink hover:bg-coral-wash",
         className,
       )}
     >

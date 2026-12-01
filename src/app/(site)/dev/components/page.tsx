@@ -34,7 +34,7 @@ export default function Gallery() {
 
   return (
     <div className={cx(band, "py-10")}>
-      <div className={cx(wrap, "grid gap-16")}>
+      <div className={cx(wrap, "grid grid-cols-[minmax(0,1fr)] gap-16")}>
         <header>
           <Kicker>Gate B</Kicker>
           <h1 className={cx(displayHero, "mt-4")}>Component gallery</h1>

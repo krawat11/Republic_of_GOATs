@@ -9,7 +9,7 @@ import { RulebookLink } from "./Rulebook";
 export function SiteNav() {
   return (
     <header className={cx(band, "relative z-10")}>
-      <nav aria-label="Main" className={cx(wrap, "flex flex-wrap items-center gap-x-[22px] gap-y-3 py-[18px]")}>
+      <nav aria-label="Main" className={cx(wrap, "flex flex-wrap items-center gap-x-[22px] gap-y-3 py-[18px] max-[600px]:gap-x-2")}>
         <Link href="/" className="flex items-center gap-2.5 font-display text-[26px] leading-none max-[600px]:w-full">
           <GoatMark className="size-[34px] text-coral" />
           Republic of GOATs
@@ -24,7 +24,7 @@ export function SiteNav() {
           <Link href="/leaderboard" className="hover:underline max-[820px]:hidden">
             Leaderboard
           </Link>
-          <Link href="/search" aria-label="Search" className="grid size-10 place-items-center rounded-full hover:bg-olive">
+          <Link href="/search" aria-label="Search" className="grid size-10 place-items-center rounded-full hover:bg-olive max-[600px]:size-9">
             <SearchIcon />
           </Link>
           <RulebookLink />
