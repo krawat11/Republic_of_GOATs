@@ -1,7 +1,7 @@
 # Discovery handover
 
 Owns `src/server/seo/`, `src/app/api/v1/`, `content/` and `src/copy/`. Also, by agreement with the
-Lead: `src/app/robots.ts`, `src/app/sitemap.ts`, `src/app/llms.txt/` and `src/app/methodology/`.
+Lead: `src/app/robots.ts`, `src/app/sitemap.ts`, `src/app/llms.txt/` and `src/app/(site)/methodology/`.
 
 ## Done (phase 1)
 - **Poll page head and JSON-LD** (`src/server/seo/poll.ts`): `pollMetadata(view)` gives title (the
