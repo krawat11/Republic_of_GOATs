@@ -43,5 +43,6 @@ jobs:
         run: npx supabase test db
       - name: Generated Drizzle schema matches the migrations
         run: |
+          mkdir -p "$RUNNER_TEMP/committed" && cp src/db/schema.ts src/db/relations.ts "$RUNNER_TEMP/committed/"
           npm run db:pull
-          git diff --exit-code -- src/db || (echo "src/db is out of date: run npm run db:pull and commit" && exit 1)
+          node scripts/db-drift-check.mjs "$RUNNER_TEMP/committed" src/db

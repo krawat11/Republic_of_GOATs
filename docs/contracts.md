@@ -11,6 +11,10 @@ other's code.
   from `getViewer()` (`src/lib/auth.ts`). Rule refusals come back as result unions, never throws.
 - Clerk: `src/contracts/clerk.ts`. Slow, failed or over-budget AI calls return "review" or
   "queue". Never a silent approve.
+- Who changes a poll's status: the engine creates motions as `under_review`. The Clerk's
+  background review may move a poll from `under_review` to `live` or `rejected` (never from any
+  other status), writing a `mod_actions` row with `actor_kind = 'clerk'`. Only marshals and the
+  owner hide a live poll.
 - Events and crons: `src/contracts/events.ts`. Payloads carry ids only.
 - Public API v1: `src/contracts/api-v1.ts`. Frozen once shipped; additive changes only.
 - Database: `supabase/migrations/`. Browsers can read public rows and write nothing. Every

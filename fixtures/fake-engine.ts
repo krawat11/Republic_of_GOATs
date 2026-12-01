@@ -22,6 +22,18 @@ import { fixtures, pollFixtures, type PollFixture } from "./index";
 
 const NOW = () => new Date().toISOString();
 const uuid = () => crypto.randomUUID();
+/** Stable UUID-shaped id from a string. Reads must not use randomness: Cache Components
+ *  rejects crypto.randomUUID() while a page prerenders. */
+const stableId = (seed: string) => {
+  let h1 = 0x811c9dc5;
+  let h2 = 0x01000193;
+  for (let i = 0; i < seed.length; i++) {
+    h1 = Math.imul(h1 ^ seed.charCodeAt(i), 0x01000193) >>> 0;
+    h2 = Math.imul(h2 ^ seed.charCodeAt(i), 0x5bd1e995) >>> 0;
+  }
+  const hex = (h1.toString(16).padStart(8, "0") + h2.toString(16).padStart(8, "0")).repeat(2);
+  return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-4${hex.slice(13, 16)}-a${hex.slice(17, 20)}-${hex.slice(20, 32)}`;
+};
 const norm = (s: string) =>
   s
     .normalize("NFD")
@@ -60,7 +72,7 @@ function viewFromCard(card: PollCard): PollView {
   const leader = card.top[0];
   return {
     ...base,
-    id: uuid(),
+    id: stableId(`poll:${card.slug}`),
     slug: card.slug,
     path: card.path,
     question: card.question,
@@ -72,7 +84,11 @@ function viewFromCard(card: PollCard): PollView {
     totals: { voters: card.voters, weighted: card.voters * 1.28, arguments: card.arguments },
     board: card.top,
     boardSize: card.top.length,
-    belowLine: { answers: Math.max(0, card.answersInRunning - card.top.length), share: 0 },
+    belowLine: {
+      answers: Math.max(0, card.answersInRunning - card.top.length),
+      share: 0,
+      names: Array.from({ length: Math.min(50, Math.max(0, card.answersInRunning - card.top.length)) }, (_, i) => `Write-in ${i + 1}`),
+    },
     record: { merged: 0, removed: 0 },
     updatedAt: card.updatedAt,
     answerSentence: leader
@@ -220,12 +236,12 @@ export const fakeEngine: Engine = {
     return {
       items: [
         {
-          id: uuid(),
+          id: stableId("notification:welcome"),
           kind: "seconds_received",
           text: "Your case got 12 seconds. Your voice now counts ×4.5",
           path: fixtures.pollBig.view.path,
           readAt: null,
-          createdAt: NOW(),
+          createdAt: "2026-12-01T12:00:00.000Z",
         },
       ],
       nextCursor: null,

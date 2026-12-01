@@ -44,6 +44,13 @@ describe("fake engine", () => {
     }
   });
 
+  it("reads are deterministic (no randomness while a page prerenders)", async () => {
+    const a = await fakeEngine.getPollView("greatest-film-of-all-time");
+    const b = await fakeEngine.getPollView("greatest-film-of-all-time");
+    expect(a?.id).toBe(b?.id);
+    expect(a?.id).toMatch(/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-a[0-9a-f]{3}-[0-9a-f]{12}$/);
+  });
+
   it("reaches each castVote branch", async () => {
     expect((await fakeEngine.castVote(fakeActor, { pollSlug: slug, text: "Ronaldo" })).kind).toBe("which_one");
     expect((await fakeEngine.castVote(fakeActor, { pollSlug: slug, text: "Christiano" })).kind).toBe("did_you_mean");

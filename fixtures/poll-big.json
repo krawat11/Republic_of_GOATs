@@ -81,7 +81,23 @@
     "boardSize": 6,
     "belowLine": {
       "answers": 14,
-      "share": 0.027
+      "share": 0.027,
+      "names": [
+        "Ronaldo Nazário",
+        "Ronaldinho",
+        "Thierry Henry",
+        "Franz Beckenbauer",
+        "Alfredo Di Stéfano",
+        "George Best",
+        "Eusébio",
+        "Ferenc Puskás",
+        "Kylian Mbappé",
+        "Andrés Iniesta",
+        "Xavi",
+        "Zico",
+        "Michel Platini",
+        "Garrincha"
+      ]
     },
     "record": {
       "merged": 37,

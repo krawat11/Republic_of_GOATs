@@ -12,9 +12,26 @@ export const publicEnv = {
 export const hasSupabase = Boolean(publicEnv.supabaseUrl && publicEnv.supabaseKey);
 
 /** Server-only values. Throws when read without being set, so a missing key fails loudly. */
-export function serverEnv(name: "SUPABASE_SECRET_KEY" | "DATABASE_URL" | "ANTHROPIC_API_KEY"): string {
+export type ServerEnvName =
+  | "SUPABASE_SECRET_KEY"
+  | "DATABASE_URL"
+  | "ANTHROPIC_API_KEY"
+  | "VOYAGE_API_KEY"
+  | "INNGEST_EVENT_KEY"
+  | "INNGEST_SIGNING_KEY";
+
+export function serverEnv(name: ServerEnvName): string {
   const value =
     process.env[name] ?? (name === "SUPABASE_SECRET_KEY" ? process.env.SUPABASE_SERVICE_ROLE_KEY : undefined);
   if (!value) throw new Error(`${name} is not set. See docs/setup.md.`);
   return value;
+}
+
+/** Like serverEnv, but returns null instead of throwing (for optional services such as the Clerk). */
+export function optionalServerEnv(name: ServerEnvName): string | null {
+  try {
+    return serverEnv(name);
+  } catch {
+    return null;
+  }
 }
