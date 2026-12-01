@@ -57,7 +57,7 @@ describe.skipIf(!hasTestDb)("Gate B: live tallies equal the recompute", () => {
       const user = pick(pollUsers[p]);
       const roll = rand();
       if (roll < 0.45) {
-        const r = await t.engine.castVote({ userId: user }, { pollSlug: poll.slug, text: pick(NAMES), confirmNew: true } as never);
+        const r = await t.engine.castVote({ userId: user }, { pollSlug: poll.slug, text: pick(NAMES), confirmNew: true });
         bump(`vote:${r.kind}`);
       } else if (roll < 0.55) {
         const r = await t.engine.postArgument({ userId: user }, { pollSlug: poll.slug, body: rand() < 0.8 ? CASE : "Short take." });

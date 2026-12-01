@@ -185,6 +185,12 @@ export async function pollView(ctx: Ctx, slug: string): Promise<PollView | null>
           count(*) filter (where not t.listed and t.people > 0)::int as below
         from public.poll_tallies t where t.poll_id = ${p.id}`,
   );
+  const lobby = await rows<{ display_name: string }>(
+    ctx.tx,
+    sql`select a.display_name from public.poll_tallies t join public.answers a on a.id = t.answer_id
+        where t.poll_id = ${p.id} and not t.listed and t.people > 0
+        order by t.people desc, t.weighted desc, a.display_name limit 50`,
+  );
   const totalUnits = toUnits(toNum(p.weighted_total));
   const listedUnits = toUnits(toNum(sizes?.listed_weighted));
   const belowShare = totalUnits > 0 ? Math.max(0, Math.min(1, (totalUnits - listedUnits) / totalUnits)) : 0;
@@ -203,7 +209,11 @@ export async function pollView(ctx: Ctx, slug: string): Promise<PollView | null>
     totals: { voters, weighted: toNum(p.weighted_total), arguments: toNum(p.argument_count) },
     board,
     boardSize: toNum(sizes?.listed),
-    belowLine: { answers: toNum(sizes?.below), share: Math.round(belowShare * 1e6) / 1e6 },
+    belowLine: {
+      answers: toNum(sizes?.below),
+      share: Math.round(belowShare * 1e6) / 1e6,
+      names: lobby.map((l) => l.display_name),
+    },
     record: { merged: toNum(p.merged), removed: toNum(p.removed) },
     powerFrozenUntil: toIsoOrNull(p.power_frozen_until),
     publishedAt: toIso(p.published_at ?? p.created_at),

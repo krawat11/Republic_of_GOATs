@@ -56,6 +56,7 @@ describe.skipIf(!hasTestDb)("engine on Postgres", () => {
     const poll = await t.poll();
     const cr7 = await t.entity("Cristiano Ronaldo", [{ alias: "CR7" }, { alias: "Cristiano" }, { alias: "Ronaldo", ambiguous: true }]);
     const r9 = await t.entity("Ronaldo Nazário", [{ alias: "R9" }, { alias: "Ronaldo", ambiguous: true }]);
+    await t.db.execute(sql`update public.entities set hint = 'Brazil, b. 1976' where id = ${r9}`);
     const u1 = await t.user();
     const viaAlias = await vote(u1, poll.slug, "cr7");
     expect(viaAlias).toMatchObject({ kind: "counted", vote: { name: "Cristiano Ronaldo" } });
@@ -66,6 +67,7 @@ describe.skipIf(!hasTestDb)("engine on Postgres", () => {
     if (which.kind === "which_one") {
       expect(which.options.map((o) => o.entityId).sort()).toEqual([cr7, r9].sort());
       const picked = which.options.find((o) => o.entityId === r9);
+      expect(picked?.hint).toBe("Brazil, b. 1976");
       const counted = await vote(u2, poll.slug, "Ronaldo", { entityId: picked?.entityId });
       expect(counted).toMatchObject({ kind: "counted", vote: { name: "Ronaldo Nazário" } });
     }
@@ -254,7 +256,7 @@ describe.skipIf(!hasTestDb)("engine on Postgres", () => {
     await t.db.execute(sql`update public.poll_tallies set people = 99 where poll_id = ${poll.id}`);
     const fixed = await t.engine.recomputeTallies({ pollId: poll.id });
     expect(fixed.driftFixed).toBeGreaterThan(0);
-    expect((await t.engine.getPollView(poll.slug))?.belowLine.answers).toBe(1);
+    expect((await t.engine.getPollView(poll.slug))?.belowLine).toMatchObject({ answers: 1, names: ["Kaká"] });
     const logged = await one(t.db, sql`select 1 from public.mod_actions where action = 'recompute_drift' and poll_id = ${poll.id}`);
     expect(logged).toBeTruthy();
   });

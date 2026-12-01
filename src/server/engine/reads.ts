@@ -206,21 +206,23 @@ export async function suggest(ctx: Ctx, pollSlug: string, prefix: string): Promi
   );
   if (!poll) return [];
   const like = `%${q.replace(/[%_\\]/g, "\\$&")}%`;
-  const answers = await rows<{ id: string; entity_id: string | null; display_name: string; normalised: string }>(
+  const answers = await rows<{ id: string; entity_id: string | null; display_name: string; normalised: string; hint: string | null }>(
     ctx.tx,
-    sql`select id, entity_id, display_name, normalised from public.answers
+    sql`select id, entity_id, display_name, normalised,
+          (select e.hint from public.entities e where e.id = answers.entity_id) as hint
+        from public.answers
         where poll_id = ${poll.id} and status in ('pending', 'listed')
           and (normalised like ${like} or extensions.similarity(normalised, ${q}) >= 0.3)
         limit 50`,
   );
-  const library = await rows<{ entity_id: string; canonical_name: string; alias: string }>(
+  const library = await rows<{ entity_id: string; canonical_name: string; alias: string; hint: string | null }>(
     ctx.tx,
-    sql`select e.id as entity_id, e.canonical_name, ea.alias_normalised as alias
+    sql`select e.id as entity_id, e.canonical_name, ea.alias_normalised as alias, e.hint
         from public.entity_aliases ea join public.entities e on e.id = ea.entity_id
         where (ea.category_id = ${poll.category_id} or ea.category_id is null)
           and (ea.alias_normalised like ${like} or extensions.similarity(ea.alias_normalised, ${q}) >= 0.3)
         union all
-        select e.id, e.canonical_name, e.normalised from public.entities e
+        select e.id, e.canonical_name, e.normalised, e.hint from public.entities e
         where (e.category_id = ${poll.category_id} or e.category_id is null)
           and (e.normalised like ${like} or extensions.similarity(e.normalised, ${q}) >= 0.3)
         limit 100`,
@@ -237,7 +239,7 @@ export async function suggest(ctx: Ctx, pollSlug: string, prefix: string): Promi
       answerId: a.id,
       entityId: a.entity_id,
       name: a.display_name,
-      hint: null,
+      hint: a.hint,
       source: "poll",
       score: matchScore(q, a.normalised),
     });
@@ -248,7 +250,7 @@ export async function suggest(ctx: Ctx, pollSlug: string, prefix: string): Promi
       answerId: answered?.id ?? null,
       entityId: l.entity_id,
       name: answered?.display_name ?? l.canonical_name,
-      hint: null,
+      hint: l.hint,
       source: answered ? "poll" : "library",
       score: Math.max(matchScore(q, l.alias), matchScore(q, normalise(l.canonical_name))),
     });

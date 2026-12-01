@@ -76,9 +76,9 @@ async function answerForEntity(ctx: Ctx, poll: PollRef, entityId: string): Promi
 async function entityOptions(ctx: Ctx, poll: PollRef, entityIds: string[]): Promise<AnswerOption[]> {
   const options: AnswerOption[] = [];
   for (const entityId of entityIds) {
-    const row = await one<{ canonical_name: string; answer_id: string | null; answer_name: string | null }>(
+    const row = await one<{ canonical_name: string; hint: string | null; answer_id: string | null; answer_name: string | null }>(
       ctx.tx,
-      sql`select e.canonical_name, a.id as answer_id, a.display_name as answer_name
+      sql`select e.canonical_name, e.hint, a.id as answer_id, a.display_name as answer_name
           from public.entities e
           left join public.answers a on a.poll_id = ${poll.id} and a.entity_id = e.id and a.status in ('pending', 'listed')
           where e.id = ${entityId} limit 1`,
@@ -88,7 +88,7 @@ async function entityOptions(ctx: Ctx, poll: PollRef, entityIds: string[]): Prom
       answerId: row.answer_id,
       entityId,
       name: row.answer_name ?? row.canonical_name,
-      hint: null,
+      hint: row.hint,
       source: row.answer_id ? "poll" : "library",
     });
   }
@@ -143,9 +143,10 @@ export async function resolveAnswer(
 
   // Near match: "Christiano Ronaldo" -> "Did you mean Cristiano Ronaldo?"
   if (!input.confirmNew) {
-    const near = await rows<{ answer_id: string | null; entity_id: string | null; name: string; source: "poll" | "library" }>(
+    const near = await rows<{ answer_id: string | null; entity_id: string | null; name: string; hint: string | null; source: "poll" | "library" }>(
       ctx.tx,
-      sql`(select a.id as answer_id, a.entity_id, a.display_name as name, 'poll' as source,
+      sql`(select a.id as answer_id, a.entity_id, a.display_name as name,
+                (select e.hint from public.entities e where e.id = a.entity_id) as hint, 'poll' as source,
                 greatest(extensions.similarity(a.normalised, ${n}), extensions.word_similarity(${n}, a.normalised)) as score
            from public.answers a
            where a.poll_id = ${poll.id} and a.status in ('pending', 'listed')
@@ -153,14 +154,14 @@ export async function resolveAnswer(
                   or extensions.word_similarity(${n}, a.normalised) >= ${NEAR_WORD_MATCH})
            order by score desc limit 3)
           union all
-          (select null, e.id, e.canonical_name, 'library',
+          (select null, e.id, e.canonical_name, e.hint, 'library',
                 max(greatest(extensions.similarity(ea.alias_normalised, ${n}), extensions.word_similarity(${n}, ea.alias_normalised))) as score
            from public.entity_aliases ea join public.entities e on e.id = ea.entity_id
            where (ea.category_id = ${poll.categoryId} or ea.category_id is null)
              and not ea.is_ambiguous
              and (extensions.similarity(ea.alias_normalised, ${n}) >= ${NEAR_MATCH}
                   or extensions.word_similarity(${n}, ea.alias_normalised) >= ${NEAR_WORD_MATCH})
-           group by e.id, e.canonical_name
+           group by e.id, e.canonical_name, e.hint
            order by score desc limit 3)`,
     );
     const seen = new Set<string>();
@@ -169,7 +170,7 @@ export async function resolveAnswer(
       const key = r.entity_id ?? r.answer_id ?? r.name;
       if (seen.has(key)) continue;
       seen.add(key);
-      options.push({ answerId: r.answer_id, entityId: r.entity_id, name: r.name, hint: null, source: r.source });
+      options.push({ answerId: r.answer_id, entityId: r.entity_id, name: r.name, hint: r.hint, source: r.source });
     }
     if (options.length > 0) return { kind: "did_you_mean", options: options.slice(0, 3) };
   }

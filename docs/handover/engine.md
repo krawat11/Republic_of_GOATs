@@ -34,14 +34,10 @@ Owns `src/server/engine/` and `src/app/admin/`.
 `GATE_B_OPS=10000` for the full gate run (~1 minute). The harness builds a template database
 from `testing/supabase-shim.sql` plus every migration and gives each test file its own copy.
 
-## Asked of the Lead (contract)
-- `CastVoteInput.confirmNew?: boolean`: without it a voter who means a different person than the
-  "Did you mean" suggestion can never add their answer. The engine already reads it.
-- `EditArgumentResult` needs a `too_short` kind (a case edited under 80 characters). Interim:
-  `blocked` with reason `moderation` and a plain message.
-- `AnswerOption.hint` ("Portugal, b. 1985") has no column; always null until entities get one.
-- CI: add a step that runs `npm test` with `ENGINE_TEST_DATABASE_URL` in the `database` job, so
-  Gate B runs on every PR.
+## Contract follow-ups (done)
+- Lead added `CastVoteInput.confirmNew`, `EditArgumentResult.too_short`, `entities.hint`,
+  `BelowLine.names` and a CI step that runs the database tests. All are wired in.
+- `engineJobs` in `src/server/index.ts` now points at `realEngineJobs`.
 
 ## Next
 - Inngest: replace the logging `emit` in `index.ts` with the Clerk's client once it exists.

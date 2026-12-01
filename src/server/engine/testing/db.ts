@@ -36,7 +36,17 @@ function urlFor(database: string): string {
   return url.toString();
 }
 
+/** Test files run in parallel workers: one builds the template while the others wait. */
 async function buildTemplate(admin: postgres.Sql): Promise<void> {
+  await admin`select pg_advisory_lock(424242)`;
+  try {
+    await buildTemplateLocked(admin);
+  } finally {
+    await admin`select pg_advisory_unlock(424242)`;
+  }
+}
+
+async function buildTemplateLocked(admin: postgres.Sql): Promise<void> {
   const migrations = readdirSync(path.join(root, "supabase/migrations"))
     .filter((f) => f.endsWith(".sql"))
     .sort();

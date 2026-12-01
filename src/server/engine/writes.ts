@@ -118,7 +118,7 @@ async function logSignals(ctx: Ctx, userId: string, kind: "vote" | "second" | "a
 export async function castVote(
   env: Env,
   userId: string,
-  input: CastVoteInput & { confirmNew?: boolean },
+  input: CastVoteInput,
   signals: RequestSignals | undefined,
   postArgumentFn: (body: string) => Promise<PostArgumentResult>,
 ): Promise<CastVoteResult> {
@@ -365,9 +365,9 @@ export async function editArgument(
   }
   const body = (input.body ?? "").trim().slice(0, 2000);
   if (!body) return blocked("moderation", "Write something first.");
-  // A case stays a case: it may already have seconds. (Interim copy until the contract has a code.)
+  // A case stays a case: it may already have seconds.
   if (arg.kind === "case" && argumentKind(body, env.settings.arguments) !== "case") {
-    return blocked("moderation", `A case needs at least ${env.settings.arguments.minCaseLength} characters.`);
+    return { kind: "too_short", minLength: env.settings.arguments.minCaseLength };
   }
   const verdict = await moderate(env.deps, body, "argument", { pollQuestion: arg.question });
   if (verdict.decision === "block") return blocked("moderation");
