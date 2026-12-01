@@ -146,7 +146,7 @@ export class FakeStore implements ClerkStore {
     return ids;
   }
   async ballotCandidatesFor(date: IsoDate) {
-    return this.candidates.filter((c) => c.ballotDate === date).map((c) => ({ id: c.id, status: c.status, reason: c.reason }));
+    return this.candidates.filter((c) => c.ballotDate === date).map((c) => ({ id: c.id, status: c.status, picked: c.picked }));
   }
 }
 

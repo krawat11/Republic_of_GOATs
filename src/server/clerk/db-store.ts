@@ -264,8 +264,8 @@ export function drizzleClerkStore(db: Db): ClerkStore {
         const ids: Id[] = [];
         for (const c of list) {
           const [row] = (await tx.execute(sql`
-            insert into public.ballot_candidates (ballot_date, question, template_id, slot_values, category_id, predicted_score, reason)
-            values (${c.ballotDate}::date, ${c.question}, ${c.templateId}, ${c.slotValues}::text[], ${c.categoryId}, ${c.predictedScore}, ${c.reason})
+            insert into public.ballot_candidates (ballot_date, question, template_id, slot_values, category_id, predicted_score, reason, picked)
+            values (${c.ballotDate}::date, ${c.question}, ${c.templateId}, ${c.slotValues}::text[], ${c.categoryId}, ${c.predictedScore}, ${c.reason}, ${c.picked})
             returning id`)) as unknown as { id: Id }[];
           ids.push(row.id);
         }
@@ -275,7 +275,7 @@ export function drizzleClerkStore(db: Db): ClerkStore {
 
     async ballotCandidatesFor(date) {
       return rows(sql`
-        select id, status, reason from public.ballot_candidates where ballot_date = ${date}::date order by predicted_score desc nulls last`);
+        select id, status, picked from public.ballot_candidates where ballot_date = ${date}::date order by predicted_score desc nulls last`);
     },
   };
 }

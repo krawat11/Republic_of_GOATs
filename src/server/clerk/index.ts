@@ -13,7 +13,7 @@
 import "server-only";
 import type { Clerk } from "@/contracts/clerk";
 import { getDb } from "@/db/client";
-import { serverEnv } from "@/lib/env";
+import { optionalServerEnv, serverEnv } from "@/lib/env";
 import { createClerk } from "./create";
 import { drizzleClerkStore } from "./db-store";
 import { anthropicModelClient, voyageEmbedder, type Embedder } from "./llm";
@@ -24,13 +24,15 @@ const noEmbedder: Embedder = {
   },
 };
 
+const voyageOrNone = (key: string | null): Embedder => (key ? voyageEmbedder(key) : noEmbedder);
+
 let instance: ReturnType<typeof createClerk> | undefined;
 
 export function getClerk(): ReturnType<typeof createClerk> {
   instance ??= createClerk({
     store: drizzleClerkStore(getDb()),
     model: anthropicModelClient(serverEnv("ANTHROPIC_API_KEY")),
-    embedder: process.env.VOYAGE_API_KEY ? voyageEmbedder(process.env.VOYAGE_API_KEY) : noEmbedder,
+    embedder: voyageOrNone(optionalServerEnv("VOYAGE_API_KEY")),
   });
   return instance;
 }
@@ -47,4 +49,3 @@ export const clerk: Clerk = {
 
 export { createClerk } from "./create";
 export { canAutoMerge } from "./merges";
-export { PICK_PREFIX } from "./ballot";

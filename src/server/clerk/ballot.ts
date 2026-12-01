@@ -74,8 +74,6 @@ export const DraftOutput = z.object({
 });
 export type DraftOutput = z.infer<typeof DraftOutput>;
 
-export const PICK_PREFIX = "Clerk's pick. ";
-
 /** Keep only drafts that fit a real template and category and aren't already on the site. */
 export function validateDrafts(
   output: DraftOutput,
@@ -150,7 +148,8 @@ export async function draftDailyBallot(
     schema: DraftOutput,
     maxTokens: 8000,
     lane: "background",
-    effort: "high",
+    // Medium keeps a 10-question draft inside the 30-second background limit.
+    effort: "medium",
     verdictOf: (o) => `${o.candidates.length} drafted`,
   });
   if (!run.output) return { ...run.meta, candidates: [], picked: [-1, -1] };
@@ -166,7 +165,8 @@ export async function draftDailyBallot(
       slotValues: c.slotValues,
       categoryId: categories.find((cat) => cat.slug === c.categorySlug)!.id,
       predictedScore: c.predictedScore,
-      reason: picked.includes(i) ? `${PICK_PREFIX}${c.reason}` : c.reason,
+      reason: c.reason,
+      picked: picked.includes(i),
     })),
   );
   return { ...run.meta, candidates, picked };

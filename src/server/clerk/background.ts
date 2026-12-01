@@ -9,7 +9,6 @@
 import type { Id, IsoDate } from "@/contracts/domain";
 import type { EngineJobs } from "@/contracts/engine";
 import type { ModerationKind } from "@/contracts/clerk";
-import { PICK_PREFIX } from "./ballot";
 import type { createClerk } from "./create";
 import { canAutoMerge } from "./merges";
 
@@ -184,7 +183,7 @@ export async function publishDailyBallot(clerk: ClerkInstance, jobs: Pick<Engine
   const candidates = await clerk.runner.store.ballotCandidatesFor(date);
   let toPublish = candidates.filter((c) => c.status === "approved");
   if (!toPublish.length && settings.autopilot) {
-    toPublish = candidates.filter((c) => c.status === "proposed" && c.reason?.startsWith(PICK_PREFIX));
+    toPublish = candidates.filter((c) => c.status === "proposed" && c.picked);
   }
   const published: Id[] = [];
   for (const c of toPublish.slice(0, settings.perDay)) {

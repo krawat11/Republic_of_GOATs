@@ -9,7 +9,7 @@ Owns `src/server/clerk/` and `src/inngest/`.
   timeout / error / refusal / over budget returns "review" or "queue". Never approve or allow.
 - Models from `app_settings.ai`: `fastModel` (claude-haiku-5-5) for anything a voter waits on,
   with `timeoutMs` (3 s); `editorModel` (claude-opus-5-5) for the Daily Ballot and playbook,
-  with `backgroundTimeoutMs` (default 120 s, not in the seed row; nobody waits on a cron).
+  with `backgroundTimeoutMs` (30 s).
 - Embeddings: Claude has none, so `embedQuestion` uses Voyage `voyage-3.5` at 1024 dimensions.
   Without `VOYAGE_API_KEY` it returns null and background review falls back to trigram search.
 - Merges: alias library + spelling + shared-word rules find pairs and flag ambiguity ("Ronaldo"
@@ -18,7 +18,7 @@ Owns `src/server/clerk/` and `src/inngest/`.
 - Async jobs never remove text: they open a `reports` row (source "clerk") for the marshals.
 - Daily Ballot: debate score 0-10 (vote-through, arguments per vote, closeness of top two,
   shares, spread, volume), 10 drafts from the editor model, 2 picks from different states
-  (stored with reason prefix "Clerk's pick. "), weekly playbook rewrite.
+  (stored as `picked`), weekly playbook rewrite.
 - Inngest: one function per event in `GoatsEvents` and per cron in `CRONS` except the email
   digest (belongs with notifications).
 - Gate B sets in `src/server/clerk/eval/`: 50 motions, 100 posts, 6 merge polls.
@@ -29,14 +29,8 @@ Owns `src/server/clerk/` and `src/inngest/`.
 - After Lead wiring: run one end-to-end motion, case and merge against a local database.
 
 ## Needs from the Lead
-- Export `engineJobs: EngineJobs` from `src/server` so `src/inngest/index.ts` can stop using
-  its placeholder; add the `/api/inngest` route (snippet in `src/inngest/index.ts`).
-- Add `ANTHROPIC_API_KEY`, `VOYAGE_API_KEY`, `INNGEST_EVENT_KEY`, `INNGEST_SIGNING_KEY` to
-  `.env.example`, `serverEnv` and docs/setup.md.
-- Confirm the Clerk may set `polls.status` for motions it reviews in the background (it does
-  now, only from `under_review`, with a `mod_actions` row). Otherwise add an engine job for it.
-- Optional contract tidy-ups: a `picked` column on `ballot_candidates` instead of the reason
-  prefix; `backgroundTimeoutMs` and `embeddingModel` in the `ai` settings row.
+- Done in e3a0cd6: `engineJobs` export, env keys, background motion review confirmed,
+  `ballot_candidates.picked`, ai settings row. Still to come: the `/api/inngest` route on merge.
 
 ## Blocked
 - Live eval needs `ANTHROPIC_API_KEY` (and ideally `VOYAGE_API_KEY`).

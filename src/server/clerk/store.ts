@@ -97,6 +97,8 @@ export type BallotCandidateInsert = {
   categoryId: Id;
   predictedScore: number;
   reason: string;
+  /** One of the Clerk's two picks for the day. */
+  picked: boolean;
 };
 
 export type ReportInsert = {
@@ -150,5 +152,5 @@ export interface ClerkStore {
   insertPlaybook(body: string): Promise<void>;
   /** Replaces any still-proposed candidates for that date. */
   replaceBallotCandidates(date: IsoDate, rows: BallotCandidateInsert[]): Promise<Id[]>;
-  ballotCandidatesFor(date: IsoDate): Promise<{ id: Id; status: "proposed" | "approved" | "rejected" | "published"; reason: string | null }[]>;
+  ballotCandidatesFor(date: IsoDate): Promise<{ id: Id; status: "proposed" | "approved" | "rejected" | "published"; picked: boolean }[]>;
 }

@@ -13,10 +13,11 @@ export const AiSettings = z.object({
   fastModel: z.string().default("claude-haiku-5-5"),
   /** Background editorial work: Daily Ballot drafts and the playbook. */
   editorModel: z.string().default("claude-opus-5-5"),
-  /** Limit for background (cron) calls, where nobody is waiting. Not in the seed row yet. */
-  backgroundTimeoutMs: z.number().int().positive().default(120_000),
-  /** 1024 dimensions to match polls.embedding. Not in the seed row yet. */
+  /** Limit for background (cron) calls, where nobody is waiting. */
+  backgroundTimeoutMs: z.number().int().positive().default(30_000),
+  /** Voyage model; must return 1024 dimensions to match polls.embedding. */
   embeddingModel: z.string().default("voyage-3.5"),
+  embeddingDimensions: z.literal(1024).default(1024),
 });
 export type AiSettings = z.infer<typeof AiSettings>;
 

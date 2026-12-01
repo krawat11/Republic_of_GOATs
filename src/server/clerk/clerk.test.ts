@@ -259,15 +259,15 @@ describe("Daily Ballot", () => {
       ],
     }));
     const result = await clerk.draftDailyBallot("2026-12-03");
-    expect(model.calls[0]).toMatchObject({ model: "claude-opus-5-5", timeoutMs: 120000 });
+    expect(model.calls[0]).toMatchObject({ model: "claude-opus-5-5", timeoutMs: 30000 });
     expect(result.picked).toEqual([0, 1]);
-    expect(store.candidates.filter((c) => c.reason.startsWith("Clerk's pick."))).toHaveLength(2);
+    expect(store.candidates.filter((c) => c.picked)).toHaveLength(2);
   });
 
   it("publishes only approved candidates unless autopilot is on", async () => {
     const { clerk, store } = setup(() => ({}));
     store.candidates = [
-      { id: "k1", ballotDate: "2026-12-02", question: "q", templateId: null, slotValues: [], categoryId: "c", predictedScore: 7, reason: "Clerk's pick. x", status: "proposed" },
+      { id: "k1", ballotDate: "2026-12-02", question: "q", templateId: null, slotValues: [], categoryId: "c", predictedScore: 7, reason: "x", picked: true, status: "proposed" },
     ];
     const published: string[] = [];
     const jobs = { publishBallotCandidate: async (id: string) => (published.push(id), { kind: "not_found" as const }) };
