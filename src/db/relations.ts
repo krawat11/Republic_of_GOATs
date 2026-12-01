@@ -167,8 +167,8 @@ export const categoriesRelations = relations(categories, ({one, many}) => ({
 	polls_secondaryCategoryId: many(polls, {
 		relationName: "polls_secondaryCategoryId_categories_id"
 	}),
-	entities: many(entities),
 	ballotCandidates: many(ballotCandidates),
+	entities: many(entities),
 	follows: many(follows),
 }));
 
