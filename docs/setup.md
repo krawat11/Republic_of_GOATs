@@ -66,8 +66,19 @@ Open the Vercel preview of the foundation PR, press **Register to vote**, contin
 You should land back on the home page showing `Voter #1 · @yourname`. Then, in Supabase > Table
 Editor > `users`, set your `role` to `owner`: that makes you the Speaker.
 
+## 7. The Clerk (after Gate A)
+
+Add these to Vercel (Production and Preview, all marked Sensitive). Until they exist, every AI
+check falls back to "queue for a human", so nothing breaks.
+
+| Name | Where to get it |
+| --- | --- |
+| `ANTHROPIC_API_KEY` | [console.anthropic.com](https://console.anthropic.com) > API keys. Set a monthly spend limit there too (the app caps itself at $50 a month by default). |
+| `VOYAGE_API_KEY` | [voyageai.com](https://www.voyageai.com) > API keys. Used only for spotting duplicate questions. |
+| `INNGEST_EVENT_KEY`, `INNGEST_SIGNING_KEY` | Easiest: Vercel > Integrations > Inngest, which adds both. Otherwise [app.inngest.com](https://app.inngest.com) > your app > Manage. |
+
 ## Later phases
 
-Anthropic API (Clerk, week 2), Inngest (Clerk, week 2), Upstash and Cloudflare Turnstile
+Upstash and Cloudflare Turnstile
 (Engine, week 8), Resend (email links, Gate C), Sentry and PostHog (week 8). The Lead will send
 steps for each when the stream that needs it starts.

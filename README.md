@@ -35,7 +35,7 @@ plan is the "Build plan: phases and workstreams" section of the product plan doc
 | Engine | `src/server/engine/`, `src/app/admin/` | voting rules, matching, tallies, admin |
 | Interface | `src/components/`, `src/styles/`, `src/app/(site)/` | Almanac components and every page, on fixtures first |
 | Clerk | `src/server/clerk/`, `src/inngest/` | Claude API, review, moderation, merges, Daily Ballot |
-| Discovery | `src/server/seo/`, `src/app/api/v1/`, `content/`, `src/copy/` | SSR head, JSON-LD, sitemap, llms.txt, API v1, share images, seed polls |
+| Discovery | `src/server/seo/`, `src/app/api/v1/`, `src/app/robots.ts`, `src/app/sitemap.ts`, `src/app/llms.txt/`, `src/app/methodology/`, `content/`, `src/copy/` | SSR head, JSON-LD, sitemap, llms.txt, API v1, share images, seed polls |
 
 Edit only the folders you own. Anything else is a request to its owner.
 
