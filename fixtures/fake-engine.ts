@@ -84,7 +84,11 @@ function viewFromCard(card: PollCard): PollView {
     totals: { voters: card.voters, weighted: card.voters * 1.28, arguments: card.arguments },
     board: card.top,
     boardSize: card.top.length,
-    belowLine: { answers: Math.max(0, card.answersInRunning - card.top.length), share: 0 },
+    belowLine: {
+      answers: Math.max(0, card.answersInRunning - card.top.length),
+      share: 0,
+      names: Array.from({ length: Math.min(50, Math.max(0, card.answersInRunning - card.top.length)) }, (_, i) => `Write-in ${i + 1}`),
+    },
     record: { merged: 0, removed: 0 },
     updatedAt: card.updatedAt,
     answerSentence: leader
