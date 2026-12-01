@@ -72,7 +72,13 @@
     "boardSize": 5,
     "belowLine": {
       "answers": 4,
-      "share": 0.11
+      "share": 0.11,
+      "names": [
+        "Rio Ferdinand",
+        "Fabio Cannavaro",
+        "Bobby Moore",
+        "Carles Puyol"
+      ]
     },
     "record": {
       "merged": 1,

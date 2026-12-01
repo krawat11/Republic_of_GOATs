@@ -26,7 +26,8 @@
     "boardSize": 0,
     "belowLine": {
       "answers": 0,
-      "share": 0
+      "share": 0,
+      "names": []
     },
     "record": {
       "merged": 0,

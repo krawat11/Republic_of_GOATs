@@ -48,8 +48,8 @@ export const pollsRelations = relations(polls, ({one, many}) => ({
 		fields: [polls.authorId],
 		references: [users.id]
 	}),
-	ballotCandidates: many(ballotCandidates),
 	modActions: many(modActions),
+	ballotCandidates: many(ballotCandidates),
 	ballotScores: many(ballotScores),
 	pollSnapshots: many(pollSnapshots),
 	pollDailyStats: many(pollDailyStats),
@@ -76,7 +76,6 @@ export const usersRelations = relations(users, ({one, many}) => ({
 	categoryRequests: many(categoryRequests),
 	polls: many(polls),
 	answerFlags: many(answerFlags),
-	ballotCandidates: many(ballotCandidates),
 	reports_reporterId: many(reports, {
 		relationName: "reports_reporterId_users_id"
 	}),
@@ -85,6 +84,7 @@ export const usersRelations = relations(users, ({one, many}) => ({
 	}),
 	modActions: many(modActions),
 	notifications: many(notifications),
+	ballotCandidates: many(ballotCandidates),
 	argumentUpvotes: many(argumentUpvotes),
 	replyLikes: many(replyLikes),
 	follows: many(follows),
@@ -297,25 +297,6 @@ export const answerFlagsRelations = relations(answerFlags, ({one}) => ({
 	}),
 }));
 
-export const ballotCandidatesRelations = relations(ballotCandidates, ({one}) => ({
-	template: one(templates, {
-		fields: [ballotCandidates.templateId],
-		references: [templates.id]
-	}),
-	category: one(categories, {
-		fields: [ballotCandidates.categoryId],
-		references: [categories.id]
-	}),
-	poll: one(polls, {
-		fields: [ballotCandidates.pollId],
-		references: [polls.id]
-	}),
-	user: one(users, {
-		fields: [ballotCandidates.decidedBy],
-		references: [users.id]
-	}),
-}));
-
 export const reportsRelations = relations(reports, ({one}) => ({
 	user_reporterId: one(users, {
 		fields: [reports.reporterId],
@@ -343,6 +324,25 @@ export const modActionsRelations = relations(modActions, ({one}) => ({
 export const notificationsRelations = relations(notifications, ({one}) => ({
 	user: one(users, {
 		fields: [notifications.userId],
+		references: [users.id]
+	}),
+}));
+
+export const ballotCandidatesRelations = relations(ballotCandidates, ({one}) => ({
+	template: one(templates, {
+		fields: [ballotCandidates.templateId],
+		references: [templates.id]
+	}),
+	category: one(categories, {
+		fields: [ballotCandidates.categoryId],
+		references: [categories.id]
+	}),
+	poll: one(polls, {
+		fields: [ballotCandidates.pollId],
+		references: [polls.id]
+	}),
+	user: one(users, {
+		fields: [ballotCandidates.decidedBy],
 		references: [users.id]
 	}),
 }));
