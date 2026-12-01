@@ -255,7 +255,7 @@ export const fakeEngine: Engine = {
     const options = fixtures.pollBig.options;
     if (!input.answerId && !input.entityId) {
       if (text === "ronaldo" && options) return { kind: "which_one", options: options.whichOne };
-      if (text === "christiano" && options) return { kind: "did_you_mean", options: options.whichOne.slice(0, 1) };
+      if (text === "christiano" && options && !input.confirmNew) return { kind: "did_you_mean", options: options.whichOne.slice(0, 1) };
       if (text === "slur") return { kind: "blocked", reason: "moderation", message: "That answer can't go on the ballot." };
       if (text === "flip") return { kind: "too_soon", retryAt: new Date(Date.now() + 86_400_000).toISOString() };
     }

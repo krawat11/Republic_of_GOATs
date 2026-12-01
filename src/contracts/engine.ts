@@ -71,6 +71,9 @@ export type CastVoteInput = {
   entityId?: Id;
   /** "Make your case". 80+ characters posts a case, shorter posts a comment. */
   argument?: string;
+  /** The voter saw "Did you mean ...?" and chose "No, add mine": create `text` as a new answer
+   *  instead of suggesting again. Never skips the ambiguous-alias ("which_one") question. */
+  confirmNew?: boolean;
 };
 
 export type CastVoteResult =
@@ -98,6 +101,7 @@ export type PostArgumentResult =
 export type EditArgumentResult =
   | { kind: "edited"; argument: ArgumentView }
   | { kind: "locked"; lockedAt: IsoTime } // after 15 minutes: add an update note instead
+  | { kind: "too_short"; minLength: number } // a case can't be edited below 80 characters
   | { kind: "not_found" }
   | Blocked;
 

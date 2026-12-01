@@ -445,23 +445,6 @@ export const polls = pgTable("polls", {
 	check("polls_check", sql`secondary_category_id IS DISTINCT FROM category_id`),
 ]);
 
-export const entities = pgTable("entities", {
-	id: uuid().defaultRandom().primaryKey().notNull(),
-	canonicalName: text("canonical_name").notNull(),
-	normalised: text().notNull(),
-	categoryId: uuid("category_id"),
-	wikidataId: text("wikidata_id"),
-	createdAt: timestamp("created_at", { withTimezone: true, mode: 'string' }).defaultNow().notNull(),
-}, (table) => [
-	index("entities_name_fts").using("gin", sql`to_tsvector('simple'::regconfig, canonical_name)`),
-	index("entities_normalised_trgm").using("gin", table.normalised.asc().nullsLast()),
-	foreignKey({
-			columns: [table.categoryId],
-			foreignColumns: [categories.id],
-			name: "entities_category_id_fkey"
-		}).onDelete("set null"),
-]);
-
 export const answerFlags = pgTable("answer_flags", {
 	id: uuid().defaultRandom().primaryKey().notNull(),
 	answerId: uuid("answer_id").notNull(),
@@ -628,6 +611,25 @@ export const ballotCandidates = pgTable("ballot_candidates", {
 			foreignColumns: [users.id],
 			name: "ballot_candidates_decided_by_fkey"
 		}).onDelete("set null"),
+]);
+
+export const entities = pgTable("entities", {
+	id: uuid().defaultRandom().primaryKey().notNull(),
+	canonicalName: text("canonical_name").notNull(),
+	normalised: text().notNull(),
+	categoryId: uuid("category_id"),
+	wikidataId: text("wikidata_id"),
+	createdAt: timestamp("created_at", { withTimezone: true, mode: 'string' }).defaultNow().notNull(),
+	hint: text(),
+}, (table) => [
+	index("entities_name_fts").using("gin", sql`to_tsvector('simple'::regconfig, canonical_name)`),
+	index("entities_normalised_trgm").using("gin", table.normalised.asc().nullsLast()),
+	foreignKey({
+			columns: [table.categoryId],
+			foreignColumns: [categories.id],
+			name: "entities_category_id_fkey"
+		}).onDelete("set null"),
+	check("entities_hint_check", sql`char_length(hint) <= 80`),
 ]);
 
 export const argumentUpvotes = pgTable("argument_upvotes", {
