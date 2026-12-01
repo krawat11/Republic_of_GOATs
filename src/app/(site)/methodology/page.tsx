@@ -29,7 +29,7 @@ const jsonLd = () => ({
 
 export default function MethodologyPage() {
   return (
-    <main className="mx-auto max-w-[760px] px-[max(5vw,16px)] py-10">
+    <article className="mx-auto max-w-[760px] px-[max(5vw,16px)] py-10">
       <JsonLd data={jsonLd()} />
       <p className="text-sm text-muted">
         <Link href="/" className="underline underline-offset-2">
@@ -82,6 +82,6 @@ export default function MethodologyPage() {
           )}
         </section>
       ))}
-    </main>
+    </article>
   );
 }
