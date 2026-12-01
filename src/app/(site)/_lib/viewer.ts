@@ -10,9 +10,10 @@ import type { AuthMode } from "@/components/site/ViewerContext";
 /**
  * Preview sign-in: when Supabase isn't configured AND the site runs on fixtures, a cookie set by
  * /dev/sign-in lets anyone click through the signed-in flows as a fixture voter. It switches
- * itself off the moment real sign-in exists, so it can never shadow a real account.
+ * itself off the moment real sign-in exists, so it can never shadow a real account, and never
+ * runs on the Vercel production deployment.
  */
-export const previewAuth = !hasSupabase && dataSource === "fixtures";
+export const previewAuth = !hasSupabase && dataSource === "fixtures" && process.env.VERCEL_ENV !== "production";
 export const authMode: AuthMode = hasSupabase ? "google" : previewAuth ? "preview" : "off";
 
 export const PREVIEW_COOKIE = "goats_preview_voter";

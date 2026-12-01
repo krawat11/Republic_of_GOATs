@@ -49,9 +49,7 @@ Owns `src/components/`, `src/styles/`, `src/app/(site)/`.
 - Gate C: swap `_lib/data.ts` reads to `cacheTag` per poll with the Lead.
 
 ## Requests to other streams
-- Lead (contract): `BelowLine` has only a count and a combined share, so the "N more answers in
-  the running" row can't list the lobby answers by name as the plan describes. Add
-  `names: string[]` (no percentages) if we want that list.
+- Lead: `BelowLine.names` landed (85ee6f9); the lobby row now lists them.
 - Discovery: `/methodology` lives outside `(site)`, so it has no nav, footer or Rulebook link.
   Moving it to `src/app/(site)/methodology/` gives it the site shell with no other change.
 - Copy (Discovery): the lobby line in the vote box is composed in `VoteBox.tsx` because

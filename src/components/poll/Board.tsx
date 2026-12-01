@@ -105,6 +105,18 @@ export function Board({
             </span>
           </summary>
           <ShareBar className="mt-2 h-1.5" width={top ? belowLine.share / top : 0} />
+          {belowLine.names.length > 0 && (
+            <ul className="m-0 mt-3 flex list-none flex-wrap gap-1.5 p-0" aria-label="Answers in the lobby">
+              {belowLine.names.map((n) => (
+                <li key={n} className="rounded-full bg-olive px-3 py-[3px] text-sm">
+                  {n}
+                </li>
+              ))}
+              {belowLine.answers > belowLine.names.length && (
+                <li className="px-1 py-[3px] text-sm text-muted">and {count(belowLine.answers - belowLine.names.length)} more</li>
+              )}
+            </ul>
+          )}
           <p className="mt-3 mb-0 text-sm text-soft">
             Lobby answers are counted but don&apos;t get a percentage until they win a seat: 2% of the weighted vote and 5 people behind them
             {voters < 50 ? " (3 people in polls under 50 voters)" : ""}.

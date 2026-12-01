@@ -139,7 +139,7 @@ export default function Gallery() {
             </div>
             <div>
               <Label>Split decision (weighted and headcount disagree)</Label>
-              <Board board={splitCard.top} boardSize={splitCard.top.length} belowLine={{ answers: 6, share: 0.13 }} voters={splitCard.voters} />
+              <Board board={splitCard.top} boardSize={splitCard.top.length} belowLine={{ answers: 6, share: 0.13, names: ["Alain Prost", "Jim Clark", "Juan Manuel Fangio"] }} voters={splitCard.voters} />
             </div>
             <div>
               <Label>Under 50 voters</Label>
@@ -148,7 +148,7 @@ export default function Gallery() {
             <div className="grid gap-6">
               <div>
                 <Label>Answers in the running, none seated</Label>
-                <Board board={[]} boardSize={0} belowLine={{ answers: 4, share: 1 }} voters={7} answersInRunning={4} />
+                <Board board={[]} boardSize={0} belowLine={{ answers: 4, share: 1, names: [] }} voters={7} answersInRunning={4} />
               </div>
               <div>
                 <Label>Empty poll</Label>
