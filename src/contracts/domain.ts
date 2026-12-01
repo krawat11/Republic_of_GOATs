@@ -95,6 +95,9 @@ export const BelowLine = z.object({
   answers: z.number().int().min(0),
   /** Their combined weighted share, shown as one grey "Other answers" bar. */
   share: Share,
+  /** Their names, most people first, for the expandable "14 more answers in the running" row.
+   *  Never with percentages. Capped at 50; `answers` is the full count. */
+  names: z.array(z.string()).max(50),
 });
 export type BelowLine = z.infer<typeof BelowLine>;
 

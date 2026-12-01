@@ -488,44 +488,6 @@ export const answerFlags = pgTable("answer_flags", {
 	check("answer_flags_check", sql`answer_id <> same_as_answer_id`),
 ]);
 
-export const ballotCandidates = pgTable("ballot_candidates", {
-	id: uuid().defaultRandom().primaryKey().notNull(),
-	ballotDate: date("ballot_date").notNull(),
-	question: text().notNull(),
-	templateId: uuid("template_id"),
-	slotValues: text("slot_values").array().default([""]).notNull(),
-	categoryId: uuid("category_id").notNull(),
-	predictedScore: numeric("predicted_score", { precision: 6, scale:  3 }),
-	reason: text(),
-	status: ballotStatus().default('proposed').notNull(),
-	pollId: uuid("poll_id"),
-	decidedBy: uuid("decided_by"),
-	decidedAt: timestamp("decided_at", { withTimezone: true, mode: 'string' }),
-	createdAt: timestamp("created_at", { withTimezone: true, mode: 'string' }).defaultNow().notNull(),
-}, (table) => [
-	index("ballot_candidates_date").using("btree", table.ballotDate.asc().nullsLast(), table.status.asc().nullsLast()),
-	foreignKey({
-			columns: [table.templateId],
-			foreignColumns: [templates.id],
-			name: "ballot_candidates_template_id_fkey"
-		}).onDelete("set null"),
-	foreignKey({
-			columns: [table.categoryId],
-			foreignColumns: [categories.id],
-			name: "ballot_candidates_category_id_fkey"
-		}).onDelete("cascade"),
-	foreignKey({
-			columns: [table.pollId],
-			foreignColumns: [polls.id],
-			name: "ballot_candidates_poll_id_fkey"
-		}).onDelete("set null"),
-	foreignKey({
-			columns: [table.decidedBy],
-			foreignColumns: [users.id],
-			name: "ballot_candidates_decided_by_fkey"
-		}).onDelete("set null"),
-]);
-
 export const editorPlaybook = pgTable("editor_playbook", {
 	id: uuid().defaultRandom().primaryKey().notNull(),
 	body: text().notNull(),
@@ -628,6 +590,45 @@ export const appSettings = pgTable("app_settings", {
 	description: text(),
 	updatedAt: timestamp("updated_at", { withTimezone: true, mode: 'string' }).defaultNow().notNull(),
 });
+
+export const ballotCandidates = pgTable("ballot_candidates", {
+	id: uuid().defaultRandom().primaryKey().notNull(),
+	ballotDate: date("ballot_date").notNull(),
+	question: text().notNull(),
+	templateId: uuid("template_id"),
+	slotValues: text("slot_values").array().default([""]).notNull(),
+	categoryId: uuid("category_id").notNull(),
+	predictedScore: numeric("predicted_score", { precision: 6, scale:  3 }),
+	reason: text(),
+	status: ballotStatus().default('proposed').notNull(),
+	pollId: uuid("poll_id"),
+	decidedBy: uuid("decided_by"),
+	decidedAt: timestamp("decided_at", { withTimezone: true, mode: 'string' }),
+	createdAt: timestamp("created_at", { withTimezone: true, mode: 'string' }).defaultNow().notNull(),
+	picked: boolean().default(false).notNull(),
+}, (table) => [
+	index("ballot_candidates_date").using("btree", table.ballotDate.asc().nullsLast(), table.status.asc().nullsLast()),
+	foreignKey({
+			columns: [table.templateId],
+			foreignColumns: [templates.id],
+			name: "ballot_candidates_template_id_fkey"
+		}).onDelete("set null"),
+	foreignKey({
+			columns: [table.categoryId],
+			foreignColumns: [categories.id],
+			name: "ballot_candidates_category_id_fkey"
+		}).onDelete("cascade"),
+	foreignKey({
+			columns: [table.pollId],
+			foreignColumns: [polls.id],
+			name: "ballot_candidates_poll_id_fkey"
+		}).onDelete("set null"),
+	foreignKey({
+			columns: [table.decidedBy],
+			foreignColumns: [users.id],
+			name: "ballot_candidates_decided_by_fkey"
+		}).onDelete("set null"),
+]);
 
 export const argumentUpvotes = pgTable("argument_upvotes", {
 	argumentId: uuid("argument_id").notNull(),
