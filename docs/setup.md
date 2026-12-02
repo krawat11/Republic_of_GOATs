@@ -7,8 +7,15 @@ the repo or into chat.**
 ## 1. Supabase project
 
 1. Sign in at [supabase.com](https://supabase.com) with GitHub. New project:
-   name `republic-of-goats`, a strong database password (save it in your password manager),
-   region closest to most early voters (for a global audience, `us-east-1` or `eu-west-2`).
+   - Name `republic-of-goats`. Skip "Connect GitHub" (our Deploy migrations workflow does that job).
+   - Database password: letters and numbers only (symbols must be percent-encoded in
+     `DATABASE_URL`). Save it in your password manager.
+   - Region: "Need a specific region?" > East US (North Virginia), `us-east-1`. Vercel runs
+     functions in Washington DC by default, so the database sits next to them.
+   - Data access: tick all three (Data API, grant API access to new tables, RLS on new tables).
+     Without the grant, the server cannot read `users` and sign-in fails. Our migrations
+     revoke every browser write anyway.
+   - Leave Advanced configuration alone.
 2. Note the **project ref**: the `xxxx` in `https://xxxx.supabase.co`. This one is not secret.
 3. Project Settings > API keys: you will copy the **publishable** key and the **secret** key in step 4.
 4. Connect (top bar) > ORMs or Connection string > **Transaction pooler** (port 6543). This is `DATABASE_URL`.
