@@ -4,8 +4,9 @@ name: Deploy migrations
 # Needs three repository secrets (docs/setup.md, step 5). Skips itself until they exist.
 on:
   push:
-    branches: [main]
-    paths: ["supabase/migrations/**"]
+    # TEMPORARY: the PR branch and the workflow path are here for a one-off run before main exists. Remove after.
+    branches: [main, claude/project-thread-mtap90]
+    paths: ["supabase/migrations/**", ".github/workflows/deploy-migrations.yml"]
   workflow_dispatch:
 
 jobs:
