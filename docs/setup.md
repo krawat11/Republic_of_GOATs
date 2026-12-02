@@ -10,8 +10,9 @@ the repo or into chat.**
    - Name `republic-of-goats`. Skip "Connect GitHub" (our Deploy migrations workflow does that job).
    - Database password: letters and numbers only (symbols must be percent-encoded in
      `DATABASE_URL`). Save it in your password manager.
-   - Region: "Need a specific region?" > East US (North Virginia), `us-east-1`. Vercel runs
-     functions in Washington DC by default, so the database sits next to them.
+   - Region: the live project is in West EU (Ireland), `eu-west-1`. `vercel.json` pins Vercel
+     functions to Dublin (`dub1`) so they sit next to the database. If you ever move the
+     database, change that region to match.
    - Data access: tick all three (Data API, grant API access to new tables, RLS on new tables).
      Without the grant, the server cannot read `users` and sign-in fails. Our migrations
      revoke every browser write anyway.
