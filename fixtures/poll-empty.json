@@ -1,0 +1,42 @@
+{
+  "view": {
+    "id": "0fe9c5b8-c3d6-425f-ae02-0bdab25c7ec8",
+    "slug": "best-football-kit-design-of-all-time",
+    "path": "/football/best-football-kit-design-of-all-time",
+    "question": "What is the best football kit design of all time?",
+    "category": {
+      "slug": "football",
+      "name": "Football",
+      "groupSlug": "sport"
+    },
+    "subtopic": {
+      "slug": "kits-and-design",
+      "name": "Kits and design"
+    },
+    "secondaryCategory": null,
+    "tier": "niche",
+    "askedBy": "ballon_dor_bea",
+    "isDaily": false,
+    "totals": {
+      "voters": 0,
+      "weighted": 0,
+      "arguments": 0
+    },
+    "board": [],
+    "boardSize": 0,
+    "belowLine": {
+      "answers": 0,
+      "share": 0,
+      "names": []
+    },
+    "record": {
+      "merged": 0,
+      "removed": 0
+    },
+    "powerFrozenUntil": null,
+    "publishedAt": "2026-12-01T12:00:00.000Z",
+    "updatedAt": "2026-12-01T12:00:00.000Z",
+    "answerSentence": "Nobody has voted on the best football kit design of all time yet. Be the first."
+  },
+  "arguments": []
+}

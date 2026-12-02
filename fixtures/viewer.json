@@ -1,0 +1,32 @@
+{
+  "signedIn": {
+    "userId": "ed27a0fd-0c1c-439d-a8d2-57dfdef3b568",
+    "username": "tiki_taka_tom",
+    "displayName": "Tom",
+    "voterNumber": 412,
+    "role": "voter",
+    "emailVerified": true,
+    "rulebookSeenAt": "2026-10-14T12:31:00.000Z",
+    "createdAt": "2026-10-14T12:30:00.000Z"
+  },
+  "firstSignUp": {
+    "userId": "cb5cabe8-4ead-41ac-a7b6-ef75abe9ae43",
+    "username": "new_voter",
+    "displayName": null,
+    "voterNumber": 1204,
+    "role": "voter",
+    "emailVerified": true,
+    "rulebookSeenAt": null,
+    "createdAt": "2026-12-01T12:00:00.000Z"
+  },
+  "owner": {
+    "userId": "62898d15-850d-46de-ae8e-8b987fd59e3a",
+    "username": "the_speaker",
+    "displayName": "The Speaker",
+    "voterNumber": 1,
+    "role": "owner",
+    "emailVerified": true,
+    "rulebookSeenAt": "2026-10-01T00:00:00.000Z",
+    "createdAt": "2026-10-01T00:00:00.000Z"
+  }
+}

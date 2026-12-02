@@ -1,0 +1,53 @@
+{
+  "query": "messi",
+  "polls": [
+    {
+      "slug": "greatest-footballer-of-all-time",
+      "path": "/football/greatest-footballer-of-all-time",
+      "question": "Who is the greatest footballer of all time?",
+      "category": {
+        "slug": "football",
+        "name": "Football",
+        "groupSlug": "sport"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "b37127c8-cd1e-4bed-a3fa-7ed38d8b1e0c",
+          "name": "Lionel Messi",
+          "rank": 1,
+          "people": 14502,
+          "weighted": 20094.4,
+          "share": 0.38,
+          "headcountShare": 0.352
+        },
+        {
+          "answerId": "44245fd6-b25b-40d2-ae83-8933c26a5758",
+          "name": "Cristiano Ronaldo",
+          "rank": 2,
+          "people": 11989,
+          "weighted": 14277.6,
+          "share": 0.27,
+          "headcountShare": 0.291
+        },
+        {
+          "answerId": "f747d2b1-ac1d-4732-a904-59ce1f4ef7df",
+          "name": "Pelé",
+          "rank": 3,
+          "people": 7045,
+          "weighted": 9518.4,
+          "share": 0.18,
+          "headcountShare": 0.171
+        }
+      ],
+      "answersInRunning": 20,
+      "voters": 41200,
+      "arguments": 3120,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    }
+  ],
+  "categories": [],
+  "askSuggestion": null
+}

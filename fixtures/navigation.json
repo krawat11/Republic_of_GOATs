@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "sport",
+    "name": "Sport",
+    "categories": [
+      {
+        "slug": "football",
+        "name": "Football",
+        "groupSlug": "sport"
+      },
+      {
+        "slug": "basketball",
+        "name": "Basketball",
+        "groupSlug": "sport"
+      },
+      {
+        "slug": "tennis",
+        "name": "Tennis",
+        "groupSlug": "sport"
+      },
+      {
+        "slug": "motorsport",
+        "name": "Motorsport",
+        "groupSlug": "sport"
+      },
+      {
+        "slug": "combat-sports",
+        "name": "Combat sports",
+        "groupSlug": "sport"
+      }
+    ]
+  },
+  {
+    "slug": "music",
+    "name": "Music",
+    "categories": [
+      {
+        "slug": "hip-hop",
+        "name": "Hip-hop",
+        "groupSlug": "music"
+      },
+      {
+        "slug": "rock",
+        "name": "Rock",
+        "groupSlug": "music"
+      },
+      {
+        "slug": "pop",
+        "name": "Pop",
+        "groupSlug": "music"
+      }
+    ]
+  },
+  {
+    "slug": "film-and-tv",
+    "name": "Film and TV",
+    "categories": [
+      {
+        "slug": "movies",
+        "name": "Movies",
+        "groupSlug": "film-and-tv"
+      },
+      {
+        "slug": "tv-series",
+        "name": "TV series",
+        "groupSlug": "film-and-tv"
+      },
+      {
+        "slug": "animation-and-anime",
+        "name": "Animation and anime",
+        "groupSlug": "film-and-tv"
+      }
+    ]
+  },
+  {
+    "slug": "games",
+    "name": "Games",
+    "categories": [
+      {
+        "slug": "video-games",
+        "name": "Video games",
+        "groupSlug": "games"
+      }
+    ]
+  },
+  {
+    "slug": "food-and-drink",
+    "name": "Food and drink",
+    "categories": [
+      {
+        "slug": "food",
+        "name": "Food",
+        "groupSlug": "food-and-drink"
+      }
+    ]
+  },
+  {
+    "slug": "places",
+    "name": "Places",
+    "categories": [
+      {
+        "slug": "cities-and-travel",
+        "name": "Cities and travel",
+        "groupSlug": "places"
+      },
+      {
+        "slug": "architecture",
+        "name": "Architecture",
+        "groupSlug": "places"
+      }
+    ]
+  },
+  {
+    "slug": "books",
+    "name": "Books",
+    "categories": [
+      {
+        "slug": "books",
+        "name": "Books",
+        "groupSlug": "books"
+      }
+    ]
+  },
+  {
+    "slug": "history",
+    "name": "History",
+    "categories": [
+      {
+        "slug": "history",
+        "name": "History",
+        "groupSlug": "history"
+      }
+    ]
+  },
+  {
+    "slug": "science-and-tech",
+    "name": "Science and tech",
+    "categories": [
+      {
+        "slug": "science",
+        "name": "Science",
+        "groupSlug": "science-and-tech"
+      },
+      {
+        "slug": "tech",
+        "name": "Tech",
+        "groupSlug": "science-and-tech"
+      }
+    ]
+  },
+  {
+    "slug": "ideas",
+    "name": "Ideas",
+    "categories": [
+      {
+        "slug": "philosophy-and-ideas",
+        "name": "Philosophy and ideas",
+        "groupSlug": "ideas"
+      }
+    ]
+  }
+]

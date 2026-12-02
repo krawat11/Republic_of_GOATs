@@ -1,0 +1,408 @@
+{
+  "category": {
+    "slug": "football",
+    "name": "Football",
+    "groupSlug": "sport",
+    "description": "The world's game, and the world's longest argument.",
+    "groupName": "Sport"
+  },
+  "totals": {
+    "voters": 66310,
+    "polls": 9
+  },
+  "stars": [
+    {
+      "slug": "greatest-footballer-of-all-time",
+      "path": "/football/greatest-footballer-of-all-time",
+      "question": "Who is the greatest footballer of all time?",
+      "category": {
+        "slug": "football",
+        "name": "Football",
+        "groupSlug": "sport"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "b37127c8-cd1e-4bed-a3fa-7ed38d8b1e0c",
+          "name": "Lionel Messi",
+          "rank": 1,
+          "people": 14502,
+          "weighted": 20094.4,
+          "share": 0.38,
+          "headcountShare": 0.352
+        },
+        {
+          "answerId": "44245fd6-b25b-40d2-ae83-8933c26a5758",
+          "name": "Cristiano Ronaldo",
+          "rank": 2,
+          "people": 11989,
+          "weighted": 14277.6,
+          "share": 0.27,
+          "headcountShare": 0.291
+        },
+        {
+          "answerId": "f747d2b1-ac1d-4732-a904-59ce1f4ef7df",
+          "name": "Pelé",
+          "rank": 3,
+          "people": 7045,
+          "weighted": 9518.4,
+          "share": 0.18,
+          "headcountShare": 0.171
+        }
+      ],
+      "answersInRunning": 20,
+      "voters": 41200,
+      "arguments": 3120,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-football-club-of-all-time",
+      "path": "/football/greatest-football-club-of-all-time",
+      "question": "What is the greatest football club of all time?",
+      "category": {
+        "slug": "football",
+        "name": "Football",
+        "groupSlug": "sport"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "da0cd926-0cbe-4101-a5f3-fa881ed55ad1",
+          "name": "Real Madrid",
+          "rank": 1,
+          "people": 4767,
+          "weighted": 6460.416,
+          "share": 0.36,
+          "headcountShare": 0.34
+        },
+        {
+          "answerId": "b70e5338-45bc-4685-add8-987b73d72750",
+          "name": "FC Barcelona",
+          "rank": 2,
+          "people": 3225,
+          "weighted": 3948.032,
+          "share": 0.22,
+          "headcountShare": 0.23
+        },
+        {
+          "answerId": "79b4c322-ddae-48b6-abac-9ec1726c077d",
+          "name": "Manchester United",
+          "rank": 3,
+          "people": 1963,
+          "weighted": 2332.928,
+          "share": 0.13,
+          "headcountShare": 0.14
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 14020,
+      "arguments": 1150,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    {
+      "slug": "greatest-world-cup-team-of-all-time",
+      "path": "/football/greatest-world-cup-team-of-all-time",
+      "question": "What is the greatest World Cup team of all time?",
+      "category": {
+        "slug": "football",
+        "name": "Football",
+        "groupSlug": "sport"
+      },
+      "tier": "star",
+      "isDaily": false,
+      "top": [
+        {
+          "answerId": "a88ede70-6e25-4e2a-a04e-9adf374dfe38",
+          "name": "Brazil 1970",
+          "rank": 1,
+          "people": 2297,
+          "weighted": 3171.8912,
+          "share": 0.41,
+          "headcountShare": 0.38
+        },
+        {
+          "answerId": "d1d9316a-b27b-49df-ab5d-defb9dd579d1",
+          "name": "Spain 2010",
+          "rank": 2,
+          "people": 1088,
+          "weighted": 1315.1744,
+          "share": 0.17,
+          "headcountShare": 0.18
+        },
+        {
+          "answerId": "e6ba1593-344d-4d47-ae63-e0deca0e43c0",
+          "name": "Argentina 2022",
+          "rank": 3,
+          "people": 1027,
+          "weighted": 1083.0848,
+          "share": 0.14,
+          "headcountShare": 0.17
+        }
+      ],
+      "answersInRunning": 9,
+      "voters": 6044,
+      "arguments": 512,
+      "badge": null,
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    }
+  ],
+  "shelves": [
+    {
+      "subtopic": {
+        "slug": "positions",
+        "name": "Positions"
+      },
+      "polls": [
+        {
+          "slug": "greatest-centre-back-of-all-time",
+          "path": "/football/greatest-centre-back-of-all-time",
+          "question": "Who is the greatest centre-back of all time?",
+          "category": {
+            "slug": "football",
+            "name": "Football",
+            "groupSlug": "sport"
+          },
+          "tier": "niche",
+          "isDaily": false,
+          "top": [
+            {
+              "answerId": "e56c2adf-b5d4-4498-abd4-a4d8746bf95e",
+              "name": "Paolo Maldini",
+              "rank": 1,
+              "people": 9,
+              "weighted": 12.865,
+              "share": 0.31,
+              "headcountShare": 0.265
+            },
+            {
+              "answerId": "a63cdc46-3a01-48b7-aa35-ca91662e4f1a",
+              "name": "Franz Beckenbauer",
+              "rank": 2,
+              "people": 7,
+              "weighted": 9.13,
+              "share": 0.22,
+              "headcountShare": 0.206
+            },
+            {
+              "answerId": "9508a740-14ee-41e7-a985-0b40ca68d2ca",
+              "name": "Franco Baresi",
+              "rank": 3,
+              "people": 5,
+              "weighted": 6.225,
+              "share": 0.15,
+              "headcountShare": 0.147
+            }
+          ],
+          "answersInRunning": 9,
+          "voters": 34,
+          "arguments": 6,
+          "badge": null,
+          "updatedAt": "2026-12-01T12:00:00.000Z"
+        },
+        {
+          "slug": "greatest-goalkeeper-of-all-time",
+          "path": "/football/greatest-goalkeeper-of-all-time",
+          "question": "Who is the greatest goalkeeper of all time?",
+          "category": {
+            "slug": "football",
+            "name": "Football",
+            "groupSlug": "sport"
+          },
+          "tier": "niche",
+          "isDaily": false,
+          "top": [],
+          "answersInRunning": 4,
+          "voters": 3,
+          "arguments": 0,
+          "badge": null,
+          "updatedAt": "2026-12-01T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "subtopic": {
+        "slug": "kits-and-design",
+        "name": "Kits and design"
+      },
+      "polls": [
+        {
+          "slug": "best-football-kit-design-of-all-time",
+          "path": "/football/best-football-kit-design-of-all-time",
+          "question": "What is the best football kit design of all time?",
+          "category": {
+            "slug": "football",
+            "name": "Football",
+            "groupSlug": "sport"
+          },
+          "tier": "niche",
+          "isDaily": false,
+          "top": [],
+          "answersInRunning": 0,
+          "voters": 0,
+          "arguments": 0,
+          "badge": null,
+          "updatedAt": "2026-12-01T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "subtopic": {
+        "slug": "managers-and-officials",
+        "name": "Managers and officials"
+      },
+      "polls": [
+        {
+          "slug": "greatest-football-manager-of-all-time",
+          "path": "/football/greatest-football-manager-of-all-time",
+          "question": "Who is the greatest football manager of all time?",
+          "category": {
+            "slug": "football",
+            "name": "Football",
+            "groupSlug": "sport"
+          },
+          "tier": "niche",
+          "isDaily": false,
+          "top": [
+            {
+              "answerId": "f80dc1e0-72f7-44c9-aeeb-850e31eedb5a",
+              "name": "Alex Ferguson",
+              "rank": 1,
+              "people": 400,
+              "weighted": 544.896,
+              "share": 0.33,
+              "headcountShare": 0.31
+            },
+            {
+              "answerId": "7cd77451-29e6-4040-afc5-fd286478ffb8",
+              "name": "Pep Guardiola",
+              "rank": 2,
+              "people": 413,
+              "weighted": 495.36,
+              "share": 0.3,
+              "headcountShare": 0.32
+            },
+            {
+              "answerId": "928006a2-d46f-428a-a860-110562e6bb9f",
+              "name": "Johan Cruyff",
+              "rank": 3,
+              "people": 129,
+              "weighted": 181.632,
+              "share": 0.11,
+              "headcountShare": 0.1
+            }
+          ],
+          "answersInRunning": 9,
+          "voters": 1290,
+          "arguments": 77,
+          "badge": null,
+          "updatedAt": "2026-12-01T12:00:00.000Z"
+        },
+        {
+          "slug": "best-football-referee-of-all-time",
+          "path": "/football/best-football-referee-of-all-time",
+          "question": "Who is the best football referee of all time?",
+          "category": {
+            "slug": "football",
+            "name": "Football",
+            "groupSlug": "sport"
+          },
+          "tier": "niche",
+          "isDaily": false,
+          "top": [
+            {
+              "answerId": "5a3ef611-28b7-46f6-a334-466de9e2659f",
+              "name": "Pierluigi Collina",
+              "rank": 1,
+              "people": 284,
+              "weighted": 374.4256,
+              "share": 0.71,
+              "headcountShare": 0.69
+            },
+            {
+              "answerId": "cbe98102-f574-4351-af8f-32f7677af157",
+              "name": "Howard Webb",
+              "rank": 2,
+              "people": 37,
+              "weighted": 42.1888,
+              "share": 0.08,
+              "headcountShare": 0.09
+            },
+            {
+              "answerId": "8660e34e-1846-4a4a-a487-5c68d4e46b29",
+              "name": "Markus Merk",
+              "rank": 3,
+              "people": 21,
+              "weighted": 26.368,
+              "share": 0.05,
+              "headcountShare": 0.05
+            }
+          ],
+          "answersInRunning": 9,
+          "voters": 412,
+          "arguments": 31,
+          "badge": null,
+          "updatedAt": "2026-12-01T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "subtopic": {
+        "slug": "moments",
+        "name": "Moments"
+      },
+      "polls": [
+        {
+          "slug": "greatest-moment-in-football-history",
+          "path": "/football/greatest-moment-in-football-history",
+          "question": "What is the greatest moment in football history?",
+          "category": {
+            "slug": "football",
+            "name": "Football",
+            "groupSlug": "sport"
+          },
+          "tier": "niche",
+          "isDaily": false,
+          "top": [
+            {
+              "answerId": "bb1e025a-6f20-4879-ae45-e5d0817f84ac",
+              "name": "Maradona's goal of the century",
+              "rank": 1,
+              "people": 597,
+              "weighted": 820.352,
+              "share": 0.29,
+              "headcountShare": 0.27
+            },
+            {
+              "answerId": "9da0db25-13b5-454b-ab68-0a3fc5a21001",
+              "name": "Aguero 93:20",
+              "rank": 2,
+              "people": 398,
+              "weighted": 452.608,
+              "share": 0.16,
+              "headcountShare": 0.18
+            },
+            {
+              "answerId": "91ff2f34-c296-41b8-a135-6c4d8a340f5c",
+              "name": "Istanbul 2005",
+              "rank": 3,
+              "people": 309,
+              "weighted": 396.032,
+              "share": 0.14,
+              "headcountShare": 0.14
+            }
+          ],
+          "answersInRunning": 9,
+          "voters": 2210,
+          "arguments": 240,
+          "badge": null,
+          "updatedAt": "2026-12-01T12:00:00.000Z"
+        }
+      ]
+    }
+  ],
+  "following": false
+}

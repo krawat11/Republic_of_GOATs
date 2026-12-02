@@ -1,0 +1,74 @@
+/*
+ * Contract 5: Almanac design tokens. Source: the round-2 Almanac render
+ * (design/goats-almanac.html in the project files). Owner of the file: Interface; changes to
+ * names or meanings go through a contract PR from the Lead, so pages never hard-code colours.
+ *
+ * Rules that come with the palette:
+ * - Coral is reserved for the #1 answer (the chair) and the vote button. Nothing else.
+ * - Lilac is the default button and highlight. Ink is the dark button and all text.
+ * - Instrument Serif for headlines, question titles and big numbers; Figtree for everything else.
+ * - Numbers use tabular figures (.num / font-variant-numeric: tabular-nums).
+ * - Answers get initial avatars on the three avatar tints in turn. No photos of real people.
+ *
+ * Light only at launch (the render is light). A dark theme would redefine these same names.
+ */
+:root {
+  /* Palette */
+  --goats-butter: #ffffeb; /* page background */
+  --goats-paper: #fffff6; /* cards, inputs, pop-up footers */
+  --goats-olive: #e4e4d0; /* panels, chips, bar tracks, segmented controls */
+  --goats-coral: #ff6c4c; /* the #1 answer and the vote button ONLY */
+  --goats-coral-tint: #ffc9b8; /* #1 answer bar fill on panels, avatar tint 1 */
+  --goats-coral-wash: #ffe2d9; /* hover on coral-outlined things */
+  --goats-lilac: #f0d7ff; /* default buttons, highlights, Rulebook header, avatar tint 2 */
+  --goats-sage: #cfe0b4; /* stamps, avatar tint 3 */
+  --goats-ink: #1a1a1a; /* text, borders, dark buttons */
+
+  /* Text */
+  --goats-text: var(--goats-ink);
+  --goats-text-soft: #3b3b35; /* ledes, secondary paragraphs */
+  --goats-text-muted: #5d5d52; /* meta lines, counts, captions */
+  --goats-bar: #8a8a78; /* non-leading share bars */
+
+  /* Lines */
+  --goats-border: #dcdcc4; /* card borders */
+  --goats-rule: #cfcfb6; /* list separators */
+  --goats-scrim: rgb(26 26 26 / 0.45); /* behind the Rulebook pop-up and the sign-in sheet */
+
+  /* Type */
+  --goats-font-display: "Instrument Serif", Georgia, serif;
+  --goats-font-text: "Figtree", system-ui, sans-serif;
+  --goats-text-base: 17px; /* body, line-height 1.55 */
+  --goats-text-sm: 15px; /* card answers */
+  --goats-text-xs: 14px; /* meta */
+  --goats-display-hero: clamp(50px, 7.4vw, 112px); /* line-height .95, tracking -0.025em */
+  --goats-display-1: clamp(34px, 4.2vw, 58px); /* section and Daily Ballot titles, line-height 1 */
+  --goats-display-2: clamp(30px, 4vw, 42px); /* pop-up titles */
+  --goats-display-card: 26px; /* card question, line-height 1.08 */
+  --goats-display-rank: 38px; /* leaderboard rank numbers, in coral */
+
+  /* Radius: one scale */
+  --goats-radius-sm: 10px; /* buttons */
+  --goats-radius-md: 14px; /* answer rows, inner panels */
+  --goats-radius-lg: 20px; /* cards */
+  --goats-radius-xl: 28px; /* big panels (Daily Ballot), pop-ups use lg+4 = 24px */
+  --goats-radius-pill: 999px;
+
+  /* Spacing: 4px base */
+  --goats-space-1: 4px;
+  --goats-space-2: 8px;
+  --goats-space-3: 12px;
+  --goats-space-4: 16px;
+  --goats-space-5: 22px;
+  --goats-space-6: 32px;
+  --goats-space-7: 48px;
+  --goats-space-8: 64px;
+  --goats-gutter: max(5vw, 16px); /* page side padding, never below 16px on phones */
+  --goats-max-width: 1240px;
+
+  /* Lines and shadow */
+  --goats-stroke: 1.5px; /* buttons, inputs, pop-ups */
+  --goats-shadow-popup: 6px 6px 0 var(--goats-ink); /* the stamped look on pop-ups */
+
+  color-scheme: light;
+}

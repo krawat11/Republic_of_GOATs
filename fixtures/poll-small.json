@@ -1,0 +1,127 @@
+{
+  "view": {
+    "id": "237be325-bcb2-4f6d-aaee-eb9225ba982d",
+    "slug": "greatest-centre-back-of-all-time",
+    "path": "/football/greatest-centre-back-of-all-time",
+    "question": "Who is the greatest centre-back of all time?",
+    "category": {
+      "slug": "football",
+      "name": "Football",
+      "groupSlug": "sport"
+    },
+    "subtopic": {
+      "slug": "positions",
+      "name": "Positions"
+    },
+    "secondaryCategory": null,
+    "tier": "niche",
+    "askedBy": "tiki_taka_tom",
+    "isDaily": false,
+    "totals": {
+      "voters": 34,
+      "weighted": 41.5,
+      "arguments": 6
+    },
+    "board": [
+      {
+        "answerId": "e56c2adf-b5d4-4498-abd4-a4d8746bf95e",
+        "name": "Paolo Maldini",
+        "rank": 1,
+        "people": 9,
+        "weighted": 12.865,
+        "share": 0.31,
+        "headcountShare": 0.265
+      },
+      {
+        "answerId": "a63cdc46-3a01-48b7-aa35-ca91662e4f1a",
+        "name": "Franz Beckenbauer",
+        "rank": 2,
+        "people": 7,
+        "weighted": 9.13,
+        "share": 0.22,
+        "headcountShare": 0.206
+      },
+      {
+        "answerId": "9508a740-14ee-41e7-a985-0b40ca68d2ca",
+        "name": "Franco Baresi",
+        "rank": 3,
+        "people": 5,
+        "weighted": 6.225,
+        "share": 0.15,
+        "headcountShare": 0.147
+      },
+      {
+        "answerId": "190709a9-4f71-483d-a4d1-961d0c32aaae",
+        "name": "Virgil van Dijk",
+        "rank": 4,
+        "people": 4,
+        "weighted": 4.98,
+        "share": 0.12,
+        "headcountShare": 0.118
+      },
+      {
+        "answerId": "22ba94ba-a20a-4117-a0b5-43453e031c34",
+        "name": "Sergio Ramos",
+        "rank": 5,
+        "people": 3,
+        "weighted": 3.735,
+        "share": 0.09,
+        "headcountShare": 0.088
+      }
+    ],
+    "boardSize": 5,
+    "belowLine": {
+      "answers": 4,
+      "share": 0.11,
+      "names": [
+        "Rio Ferdinand",
+        "Fabio Cannavaro",
+        "Bobby Moore",
+        "Carles Puyol"
+      ]
+    },
+    "record": {
+      "merged": 1,
+      "removed": 0
+    },
+    "powerFrozenUntil": null,
+    "publishedAt": "2026-11-28T08:00:00.000Z",
+    "updatedAt": "2026-12-01T12:00:00.000Z",
+    "answerSentence": "As of 1 Dec 2026, 34 voters rank Paolo Maldini the greatest centre-back of all time (31%), ahead of Franz Beckenbauer (22%) and Franco Baresi (15%)."
+  },
+  "arguments": [
+    {
+      "id": "ae9d95ba-b3d7-426c-a39f-1d2f26f945fd",
+      "pollSlug": "greatest-centre-back-of-all-time",
+      "author": {
+        "username": "anfield_anil",
+        "voterNumber": 15022
+      },
+      "answer": {
+        "answerId": "190709a9-4f71-483d-a4d1-961d0c32aaae",
+        "name": "Virgil van Dijk"
+      },
+      "switchedTo": null,
+      "kind": "case",
+      "body": "Liverpool conceded like a mid-table side before he arrived and like champions after. One player changed a whole defence in six months.",
+      "updateNote": null,
+      "updateNoteAt": null,
+      "seconds": 4,
+      "authorVoice": 3,
+      "replyCount": 0,
+      "createdAt": "2026-12-01T11:55:00.000Z",
+      "editableUntil": "2026-12-01T12:10:00.000Z",
+      "secondedByMe": false,
+      "isMine": true
+    }
+  ],
+  "myVote": {
+    "answerId": "7747b096-1efa-4db9-aedb-8c29b949e6c7",
+    "name": "Rio Ferdinand",
+    "voice": 1,
+    "listed": false,
+    "votesToBoard": 2,
+    "canChangeAt": "2026-12-02T09:00:00.000Z",
+    "castAt": "2026-12-01T09:00:00.000Z"
+  }
+}

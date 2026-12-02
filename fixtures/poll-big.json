@@ -1,0 +1,471 @@
+{
+  "view": {
+    "id": "e1e51644-e396-4952-a0b7-7c70d4907d80",
+    "slug": "greatest-footballer-of-all-time",
+    "path": "/football/greatest-footballer-of-all-time",
+    "question": "Who is the greatest footballer of all time?",
+    "category": {
+      "slug": "football",
+      "name": "Football",
+      "groupSlug": "sport"
+    },
+    "subtopic": {
+      "slug": "players",
+      "name": "Players"
+    },
+    "secondaryCategory": null,
+    "tier": "star",
+    "askedBy": null,
+    "isDaily": false,
+    "totals": {
+      "voters": 41200,
+      "weighted": 52880,
+      "arguments": 3120
+    },
+    "board": [
+      {
+        "answerId": "b37127c8-cd1e-4bed-a3fa-7ed38d8b1e0c",
+        "name": "Lionel Messi",
+        "rank": 1,
+        "people": 14502,
+        "weighted": 20094.4,
+        "share": 0.38,
+        "headcountShare": 0.352
+      },
+      {
+        "answerId": "44245fd6-b25b-40d2-ae83-8933c26a5758",
+        "name": "Cristiano Ronaldo",
+        "rank": 2,
+        "people": 11989,
+        "weighted": 14277.6,
+        "share": 0.27,
+        "headcountShare": 0.291
+      },
+      {
+        "answerId": "f747d2b1-ac1d-4732-a904-59ce1f4ef7df",
+        "name": "Pelé",
+        "rank": 3,
+        "people": 7045,
+        "weighted": 9518.4,
+        "share": 0.18,
+        "headcountShare": 0.171
+      },
+      {
+        "answerId": "f7058167-e7d4-4d6b-a601-b99029d8f7d6",
+        "name": "Diego Maradona",
+        "rank": 4,
+        "people": 3873,
+        "weighted": 4759.2,
+        "share": 0.09,
+        "headcountShare": 0.094
+      },
+      {
+        "answerId": "e244ad12-0c22-44ae-aacd-b8bc8823dd5f",
+        "name": "Zinedine Zidane",
+        "rank": 5,
+        "people": 1360,
+        "weighted": 1639.28,
+        "share": 0.031,
+        "headcountShare": 0.033
+      },
+      {
+        "answerId": "4936d2ff-fba5-4449-a6cd-fccac99a783d",
+        "name": "Johan Cruyff",
+        "rank": 6,
+        "people": 865,
+        "weighted": 1163.36,
+        "share": 0.022,
+        "headcountShare": 0.021
+      }
+    ],
+    "boardSize": 6,
+    "belowLine": {
+      "answers": 14,
+      "share": 0.027,
+      "names": [
+        "Ronaldo Nazário",
+        "Ronaldinho",
+        "Thierry Henry",
+        "Franz Beckenbauer",
+        "Alfredo Di Stéfano",
+        "George Best",
+        "Eusébio",
+        "Ferenc Puskás",
+        "Kylian Mbappé",
+        "Andrés Iniesta",
+        "Xavi",
+        "Zico",
+        "Michel Platini",
+        "Garrincha"
+      ]
+    },
+    "record": {
+      "merged": 37,
+      "removed": 4
+    },
+    "powerFrozenUntil": null,
+    "publishedAt": "2026-10-14T12:00:00.000Z",
+    "updatedAt": "2026-12-01T12:00:00.000Z",
+    "answerSentence": "As of 1 Dec 2026, 41,200 voters rank Lionel Messi the greatest footballer of all time (38%), ahead of Cristiano Ronaldo (27%) and Pelé (18%)."
+  },
+  "arguments": [
+    {
+      "id": "e044db5c-acc7-41e1-aed3-c45fa7472331",
+      "pollSlug": "greatest-footballer-of-all-time",
+      "author": {
+        "username": "tiki_taka_tom",
+        "voterNumber": 412
+      },
+      "answer": {
+        "answerId": "b37127c8-cd1e-4bed-a3fa-7ed38d8b1e0c",
+        "name": "Lionel Messi"
+      },
+      "switchedTo": null,
+      "kind": "case",
+      "body": "Eight Ballon d'Ors, a World Cup he dragged Argentina to at 35, and 91 goals in a calendar year. Nobody has been this good for this long while also being the best playmaker on the pitch.",
+      "updateNote": null,
+      "updateNoteAt": null,
+      "seconds": 412,
+      "authorVoice": 21.3,
+      "replyCount": 38,
+      "createdAt": "2026-11-11T09:11:00.000Z",
+      "editableUntil": "2026-11-11T09:26:00.000Z",
+      "secondedByMe": false,
+      "isMine": false
+    },
+    {
+      "id": "b38facf4-a8f9-46e8-ac71-92d1cbc32638",
+      "pollSlug": "greatest-footballer-of-all-time",
+      "author": {
+        "username": "siuuu_forever",
+        "voterNumber": 1893
+      },
+      "answer": {
+        "answerId": "44245fd6-b25b-40d2-ae83-8933c26a5758",
+        "name": "Cristiano Ronaldo"
+      },
+      "switchedTo": null,
+      "kind": "case",
+      "body": "Won the Champions League in England, Spain and Italy, top scorer in its history, and did it in three different systems. Messi never had to prove himself outside Barcelona until he was 34.",
+      "updateNote": null,
+      "updateNoteAt": null,
+      "seconds": 377,
+      "authorVoice": 20.4,
+      "replyCount": 53,
+      "createdAt": "2026-11-12T09:12:00.000Z",
+      "editableUntil": "2026-11-12T09:27:00.000Z",
+      "secondedByMe": false,
+      "isMine": false
+    },
+    {
+      "id": "acdb9434-4573-494f-aae5-956ef0e2477e",
+      "pollSlug": "greatest-footballer-of-all-time",
+      "author": {
+        "username": "o_rei_fan",
+        "voterNumber": 77
+      },
+      "answer": {
+        "answerId": "f747d2b1-ac1d-4732-a904-59ce1f4ef7df",
+        "name": "Pelé"
+      },
+      "switchedTo": null,
+      "kind": "case",
+      "body": "Three World Cups, the first at 17. People judge him by grainy footage, but he was doing all of this with leather balls, no protection from referees and pitches like ploughed fields.",
+      "updateNote": null,
+      "updateNoteAt": null,
+      "seconds": 151,
+      "authorVoice": 13.3,
+      "replyCount": 21,
+      "createdAt": "2026-11-13T09:13:00.000Z",
+      "editableUntil": "2026-11-13T09:28:00.000Z",
+      "secondedByMe": false,
+      "isMine": false
+    },
+    {
+      "id": "c24d2321-0ea7-4a9e-accd-5760105d5bba",
+      "pollSlug": "greatest-footballer-of-all-time",
+      "author": {
+        "username": "barrilete",
+        "voterNumber": 5021
+      },
+      "answer": {
+        "answerId": "f7058167-e7d4-4d6b-a601-b99029d8f7d6",
+        "name": "Diego Maradona"
+      },
+      "switchedTo": {
+        "answerId": "b37127c8-cd1e-4bed-a3fa-7ed38d8b1e0c",
+        "name": "Lionel Messi"
+      },
+      "kind": "case",
+      "body": "Napoli had never won the league. He won them two. Then he won a World Cup almost alone. Peak for peak, nobody has carried a team like Diego did in 1986.",
+      "updateNote": null,
+      "updateNoteAt": null,
+      "seconds": 88,
+      "authorVoice": 2,
+      "replyCount": 12,
+      "createdAt": "2026-11-14T09:14:00.000Z",
+      "editableUntil": "2026-11-14T09:29:00.000Z",
+      "secondedByMe": false,
+      "isMine": false
+    },
+    {
+      "id": "cf68f01b-0797-4ccd-ae38-b1372b369672",
+      "pollSlug": "greatest-footballer-of-all-time",
+      "author": {
+        "username": "ballon_dor_bea",
+        "voterNumber": 9030
+      },
+      "answer": {
+        "answerId": "e244ad12-0c22-44ae-aacd-b8bc8823dd5f",
+        "name": "Zinedine Zidane"
+      },
+      "switchedTo": null,
+      "kind": "case",
+      "body": "Two headers in a World Cup final and the best volley in Champions League final history. Big-game players are the greatest, and nobody owned the big games like Zizou.",
+      "updateNote": "Also: Euro 2000. Forgot that one.",
+      "updateNoteAt": "2026-11-20T10:00:00.000Z",
+      "seconds": 24,
+      "authorVoice": 5.9,
+      "replyCount": 3,
+      "createdAt": "2026-11-15T09:15:00.000Z",
+      "editableUntil": "2026-11-15T09:30:00.000Z",
+      "secondedByMe": false,
+      "isMine": false
+    },
+    {
+      "id": "ea459272-30f0-44c4-a678-e0bae7d211dd",
+      "pollSlug": "greatest-footballer-of-all-time",
+      "author": {
+        "username": "anfield_anil",
+        "voterNumber": 15022
+      },
+      "answer": {
+        "answerId": "b37127c8-cd1e-4bed-a3fa-7ed38d8b1e0c",
+        "name": "Lionel Messi"
+      },
+      "switchedTo": null,
+      "kind": "comment",
+      "body": "Messi, obviously. Not close.",
+      "updateNote": null,
+      "updateNoteAt": null,
+      "seconds": 3,
+      "authorVoice": 1,
+      "replyCount": 0,
+      "createdAt": "2026-11-16T09:16:00.000Z",
+      "editableUntil": "2026-11-16T09:31:00.000Z",
+      "secondedByMe": false,
+      "isMine": false
+    }
+  ],
+  "replies": [
+    {
+      "id": "69c95b01-02d1-4928-ab49-34b711411696",
+      "argumentId": "e044db5c-acc7-41e1-aed3-c45fa7472331",
+      "author": {
+        "username": "siuuu_forever",
+        "voterNumber": 1893
+      },
+      "body": "And how many of those Ballon d'Ors were in a league with two real teams?",
+      "likes": 41,
+      "likedByMe": false,
+      "createdAt": "2026-11-11T10:00:00.000Z"
+    },
+    {
+      "id": "5bb6df8b-aec5-48a1-aa04-0bbca6b5b733",
+      "argumentId": "e044db5c-acc7-41e1-aed3-c45fa7472331",
+      "author": {
+        "username": "o_rei_fan",
+        "voterNumber": 77
+      },
+      "body": "Fair, but 2022 settled it for me.",
+      "likes": 12,
+      "likedByMe": false,
+      "createdAt": "2026-11-11T11:30:00.000Z"
+    }
+  ],
+  "history": {
+    "pollSlug": "greatest-footballer-of-all-time",
+    "series": [
+      {
+        "answerId": "b37127c8-cd1e-4bed-a3fa-7ed38d8b1e0c",
+        "name": "Lionel Messi",
+        "points": [
+          {
+            "date": "2026-09-01",
+            "share": 0.37,
+            "rank": 1
+          },
+          {
+            "date": "2026-10-01",
+            "share": 0.3733,
+            "rank": 1
+          },
+          {
+            "date": "2026-11-01",
+            "share": 0.3767,
+            "rank": 1
+          },
+          {
+            "date": "2026-12-01",
+            "share": 0.38,
+            "rank": 1
+          }
+        ]
+      },
+      {
+        "answerId": "44245fd6-b25b-40d2-ae83-8933c26a5758",
+        "name": "Cristiano Ronaldo",
+        "points": [
+          {
+            "date": "2026-09-01",
+            "share": 0.3,
+            "rank": 2
+          },
+          {
+            "date": "2026-10-01",
+            "share": 0.29,
+            "rank": 2
+          },
+          {
+            "date": "2026-11-01",
+            "share": 0.28,
+            "rank": 2
+          },
+          {
+            "date": "2026-12-01",
+            "share": 0.27,
+            "rank": 2
+          }
+        ]
+      },
+      {
+        "answerId": "f747d2b1-ac1d-4732-a904-59ce1f4ef7df",
+        "name": "Pelé",
+        "points": [
+          {
+            "date": "2026-09-01",
+            "share": 0.17,
+            "rank": 3
+          },
+          {
+            "date": "2026-10-01",
+            "share": 0.1733,
+            "rank": 3
+          },
+          {
+            "date": "2026-11-01",
+            "share": 0.1767,
+            "rank": 3
+          },
+          {
+            "date": "2026-12-01",
+            "share": 0.18,
+            "rank": 3
+          }
+        ]
+      },
+      {
+        "answerId": "f7058167-e7d4-4d6b-a601-b99029d8f7d6",
+        "name": "Diego Maradona",
+        "points": [
+          {
+            "date": "2026-09-01",
+            "share": 0.08,
+            "rank": 4
+          },
+          {
+            "date": "2026-10-01",
+            "share": 0.0833,
+            "rank": 4
+          },
+          {
+            "date": "2026-11-01",
+            "share": 0.0867,
+            "rank": 4
+          },
+          {
+            "date": "2026-12-01",
+            "share": 0.09,
+            "rank": 4
+          }
+        ]
+      },
+      {
+        "answerId": "e244ad12-0c22-44ae-aacd-b8bc8823dd5f",
+        "name": "Zinedine Zidane",
+        "points": [
+          {
+            "date": "2026-09-01",
+            "share": 0.021,
+            "rank": 5
+          },
+          {
+            "date": "2026-10-01",
+            "share": 0.0243,
+            "rank": 5
+          },
+          {
+            "date": "2026-11-01",
+            "share": 0.0277,
+            "rank": 5
+          },
+          {
+            "date": "2026-12-01",
+            "share": 0.031,
+            "rank": 5
+          }
+        ]
+      }
+    ]
+  },
+  "myVote": {
+    "answerId": "b37127c8-cd1e-4bed-a3fa-7ed38d8b1e0c",
+    "name": "Lionel Messi",
+    "voice": 3.4,
+    "listed": true,
+    "votesToBoard": null,
+    "canChangeAt": null,
+    "castAt": "2026-11-02T18:04:00.000Z"
+  },
+  "options": {
+    "typeahead": [
+      {
+        "answerId": "44245fd6-b25b-40d2-ae83-8933c26a5758",
+        "entityId": "74ec6e36-6219-4133-ad70-28d6234167cc",
+        "name": "Cristiano Ronaldo",
+        "hint": null,
+        "source": "poll"
+      },
+      {
+        "answerId": null,
+        "entityId": "354bad69-ff0c-41d6-ac12-9a1da78ece92",
+        "name": "Ronaldo Nazário",
+        "hint": "Brazil, b. 1976",
+        "source": "library"
+      },
+      {
+        "answerId": null,
+        "entityId": "57e4ec8e-d0e0-48c1-a470-20376178097b",
+        "name": "Ronaldinho",
+        "hint": null,
+        "source": "library"
+      }
+    ],
+    "whichOne": [
+      {
+        "answerId": "44245fd6-b25b-40d2-ae83-8933c26a5758",
+        "entityId": "74ec6e36-6219-4133-ad70-28d6234167cc",
+        "name": "Cristiano Ronaldo",
+        "hint": "Portugal, b. 1985",
+        "source": "poll"
+      },
+      {
+        "answerId": null,
+        "entityId": "354bad69-ff0c-41d6-ac12-9a1da78ece92",
+        "name": "Ronaldo Nazário",
+        "hint": "Brazil, b. 1976",
+        "source": "library"
+      }
+    ]
+  }
+}

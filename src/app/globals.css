@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+/* Tailwind utilities generated from the Almanac tokens: bg-butter, text-ink, rounded-card,
+   font-display, etc. Use these or the CSS variables; never raw hex values in components. */
+@theme inline {
+  --color-butter: var(--goats-butter);
+  --color-paper: var(--goats-paper);
+  --color-olive: var(--goats-olive);
+  --color-coral: var(--goats-coral);
+  --color-coral-tint: var(--goats-coral-tint);
+  --color-coral-wash: var(--goats-coral-wash);
+  --color-lilac: var(--goats-lilac);
+  --color-sage: var(--goats-sage);
+  --color-ink: var(--goats-ink);
+  --color-soft: var(--goats-text-soft);
+  --color-muted: var(--goats-text-muted);
+  --color-bar: var(--goats-bar);
+  --color-line: var(--goats-border);
+  --color-rule: var(--goats-rule);
+
+  --font-display: var(--font-instrument-serif), var(--goats-font-display);
+  --font-sans: var(--font-figtree), var(--goats-font-text);
+
+  --radius-button: var(--goats-radius-sm);
+  --radius-row: var(--goats-radius-md);
+  --radius-card: var(--goats-radius-lg);
+  --radius-panel: var(--goats-radius-xl);
+}
+
+html {
+  background: var(--goats-butter);
+}
+
+body {
+  background: var(--goats-butter);
+  color: var(--goats-text);
+  font: 400 var(--goats-text-base) / 1.55 var(--font-figtree), var(--goats-font-text);
+  overflow-x: clip;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
