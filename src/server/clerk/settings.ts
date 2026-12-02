@@ -7,12 +7,12 @@ import { z } from "zod";
 export const AiSettings = z.object({
   /** Limit for calls made while a voter waits (question review, moderation, merge review). */
   timeoutMs: z.number().int().positive().default(3000),
-  monthlyBudgetUsd: z.number().nonnegative().default(50),
+  monthlyBudgetUsd: z.number().nonnegative().default(5),
   autoMergeConfidence: z.number().min(0).max(1).default(0.95),
   /** Inline work: review, moderation, merges. */
   fastModel: z.string().default("claude-haiku-5-5"),
-  /** Background editorial work: Daily Ballot drafts and the playbook. */
-  editorModel: z.string().default("claude-opus-5-5"),
+  /** Background editorial work: Daily Ballot drafts and the playbook. Haiku too: the budget is minimal. */
+  editorModel: z.string().default("claude-haiku-5-5"),
   /** Limit for background (cron) calls, where nobody is waiting. */
   backgroundTimeoutMs: z.number().int().positive().default(30_000),
   /** Voyage model; must return 1024 dimensions to match polls.embedding. */

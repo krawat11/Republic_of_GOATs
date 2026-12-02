@@ -120,7 +120,7 @@ export async function draftDailyBallot(
     runner.store.listTemplates(),
     runner.store.listCategories(),
     runner.store.recentScores(60),
-    runner.store.recentLiveQuestions(400),
+    runner.store.recentLiveQuestions(150),
     runner.store.latestPlaybook(),
   ]);
 
@@ -197,7 +197,7 @@ export async function writePlaybook(runner: Runner): Promise<ClerkMeta & { body:
     schema: PlaybookOutput,
     maxTokens: 4000,
     lane: "background",
-    effort: "medium",
+    effort: "low",
     verdictOf: () => "written",
   });
   // On failure keep last week's playbook rather than writing an empty one.

@@ -81,7 +81,7 @@ describe("reviewQuestion", () => {
 
   it("does not call the model when the monthly budget is spent", async () => {
     const { clerk, model, store } = setup(() => ({}));
-    store.spent = 50;
+    store.spent = 5;
     const result = await clerk.reviewQuestion(review(["footballer"]));
     expect(result).toMatchObject({ verdict: "review", fallback: true });
     expect(model.calls).toHaveLength(0);
@@ -259,7 +259,7 @@ describe("Daily Ballot", () => {
       ],
     }));
     const result = await clerk.draftDailyBallot("2026-12-03");
-    expect(model.calls[0]).toMatchObject({ model: "claude-opus-5-5", timeoutMs: 30000 });
+    expect(model.calls[0]).toMatchObject({ model: "claude-haiku-5-5", timeoutMs: 30000 });
     expect(result.picked).toEqual([0, 1]);
     expect(store.candidates.filter((c) => c.picked)).toHaveLength(2);
   });

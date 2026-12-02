@@ -8,7 +8,7 @@ Owns `src/server/clerk/` and `src/inngest/`.
   `ai_runs` row (rule-only decisions too, as model `rules`), checks the monthly budget, and on
   timeout / error / refusal / over budget returns "review" or "queue". Never approve or allow.
 - Models from `app_settings.ai`: `fastModel` (claude-haiku-5-5) for anything a voter waits on,
-  with `timeoutMs` (3 s); `editorModel` (claude-opus-5-5) for the Daily Ballot and playbook,
+  with `timeoutMs` (3 s); `editorModel` (claude-haiku-5-5 since 2026-12-02: Keshav wants the cheapest model; budget $5/month) for the Daily Ballot and playbook,
   with `backgroundTimeoutMs` (30 s).
 - Embeddings: Claude has none, so `embedQuestion` uses Voyage `voyage-3.5` at 1024 dimensions.
   Without `VOYAGE_API_KEY` it returns null and background review falls back to trigram search.
