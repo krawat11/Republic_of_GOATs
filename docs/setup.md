@@ -29,9 +29,10 @@ the repo or into chat.**
 
 1. [console.cloud.google.com](https://console.cloud.google.com) > new project `Republic of GOATs`.
 2. APIs & Services > OAuth consent screen (Google Auth Platform): External, app name
-   `Republic of GOATs`, your support email, authorised domains `republicofgoats.com` and
-   `supabase.co`. Scopes: `openid`, `email`, `profile` only. Publish the app (testing mode only
-   lets listed test users sign in).
+   `Republic of GOATs`, your support email, authorised domain `republicofgoats.com` (Google
+   rejects `supabase.co`; it isn't needed). Branding needs a home page, `/privacy` and `/terms`
+   link before Publish unlocks. Scopes: `openid`, `email`, `profile` only. Publish the app
+   (testing mode only lets listed test users sign in). Done 2026-12-02: project `republic-of-goats`.
 3. Credentials > Create credentials > OAuth client ID > Web application.
    - Authorised JavaScript origins: `https://republicofgoats.com`, `http://localhost:3000`
    - Authorised redirect URI: `https://<project-ref>.supabase.co/auth/v1/callback`
