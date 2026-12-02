@@ -1,0 +1,28 @@
+/* Interface: pop-up and sheet motion. Imported by src/app/(site)/layout.tsx. */
+dialog.goats-popup[open] {
+  animation: goats-pop 0.18s ease-out;
+}
+dialog.goats-sheet[open] {
+  animation: goats-sheet 0.22s ease-out;
+}
+@keyframes goats-pop {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+}
+@keyframes goats-sheet {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  dialog.goats-popup[open],
+  dialog.goats-sheet[open] {
+    animation: none;
+  }
+}
+html:has(dialog[open]) {
+  overflow: hidden;
+}
