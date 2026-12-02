@@ -35,6 +35,6 @@ jobs:
       - if: steps.secrets.outputs.ready == 'true'
         run: npm ci
       - if: steps.secrets.outputs.ready == 'true'
-        run: npx supabase link --project-ref "$SUPABASE_PROJECT_REF" --password "$SUPABASE_DB_PASSWORD"
+        run: npx supabase link --project-ref "$SUPABASE_PROJECT_REF"
       - if: steps.secrets.outputs.ready == 'true'
-        run: npx supabase db push --password "$SUPABASE_DB_PASSWORD"
+        run: npx supabase db push --remote --password "$SUPABASE_DB_PASSWORD" --yes

@@ -58,7 +58,7 @@ the repo or into chat.**
 ## 4. Apply the schema
 
 Easiest: step 5, then re-run the "Deploy migrations" workflow from the Actions tab.
-By hand instead: `npx supabase link --project-ref <ref>` then `npx supabase db push`.
+By hand instead: `npx supabase link --project-ref <ref>` then `npx supabase db push --remote`.
 
 ## 5. GitHub settings
 
