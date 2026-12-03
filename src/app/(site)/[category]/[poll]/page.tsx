@@ -14,8 +14,13 @@ import { engine } from "@/server";
 import { JsonLd, pollJsonLd, pollMetadata } from "@/server/seo";
 import { getAllCards, getNav, getPoll } from "../../_lib/data";
 
+/**
+ * Build only 20 landmark (star) polls ahead of time; every other poll renders on its first visit
+ * and is then cached like the rest. Building all of them hits the database once per poll from
+ * Vercel's build machines, which timed out at 160 polls and would only get slower as polls grow.
+ */
 export async function generateStaticParams() {
-  const cards = await getAllCards();
+  const cards = (await getAllCards()).filter((c) => c.tier === "star").slice(0, 20);
   return cards.map((c) => {
     const [, category, poll] = c.path.split("/");
     return { category, poll };
