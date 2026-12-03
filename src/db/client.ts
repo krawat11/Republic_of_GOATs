@@ -12,8 +12,21 @@ import * as relations from "./relations";
  */
 let client: ReturnType<typeof postgres> | undefined;
 
+/**
+ * `next build` prerenders every page at once, so it fires hundreds of queries together. Through the
+ * transaction pooler (port 6543) that pile-up stalled until Next's 50-second limit failed the build.
+ * During the build only, talk to the same pooler in session mode (port 5432), which gives each
+ * connection its own database session, and open more connections so queries don't queue.
+ */
+const isBuild = process.env.NEXT_PHASE === "phase-production-build";
+
+function connectionUrl() {
+  const url = serverEnv("DATABASE_URL");
+  return isBuild ? url.replace(/(pooler\.supabase\.com):6543\//, "$1:5432/") : url;
+}
+
 export function getDb() {
-  client ??= postgres(serverEnv("DATABASE_URL"), { prepare: false, max: 5 });
+  client ??= postgres(connectionUrl(), { prepare: false, max: isBuild ? 10 : 5 });
   return drizzle(client, { schema: { ...schema, ...relations } });
 }
 
