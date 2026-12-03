@@ -35,6 +35,9 @@ select is(
   'sign-up creates a voter row with a username'
 );
 
+-- Start from no polls: a local stack loads the 160 launch polls from the seed. Rolled back below.
+delete from public.polls;
+
 insert into public.polls (id, slug, question, category_id, status, tier, is_house)
 select '00000000-0000-0000-0000-0000000000b1', 'greatest-footballer-of-all-time',
        'Who is the greatest footballer of all time?', id, 'live', 'star', true
