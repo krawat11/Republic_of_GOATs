@@ -32,6 +32,14 @@ export async function getPoll(slug: string) {
   return { view, history, args };
 }
 
+/** Where a renamed poll lives now. Cached so its clock read doesn't break rendering an unknown address. */
+export async function getMovedPath(slug: string) {
+  "use cache";
+  cacheLife("minutes");
+  const moved = await engine.resolveSlug(slug);
+  return moved?.path ?? null;
+}
+
 export async function getCategory(slug: string) {
   "use cache";
   cacheLife("minutes");

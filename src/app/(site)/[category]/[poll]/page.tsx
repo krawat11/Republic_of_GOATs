@@ -10,9 +10,8 @@ import { Kicker } from "@/components/ui/Bits";
 import { band, display1, wrap } from "@/components/ui/styles";
 import { count, date, plural } from "@/components/format";
 import { cx } from "@/components/cx";
-import { engine } from "@/server";
 import { JsonLd, pollJsonLd, pollMetadata } from "@/server/seo";
-import { getAllCards, getNav, getPoll } from "../../_lib/data";
+import { getAllCards, getNav, getMovedPath, getPoll } from "../../_lib/data";
 
 /**
  * Build only 20 landmark (star) polls ahead of time; every other poll renders on its first visit
@@ -38,8 +37,8 @@ export default async function PollPage({ params }: PageProps<"/[category]/[poll]
   const { category, poll } = await params;
   const data = await getPoll(poll);
   if (!data) {
-    const moved = await engine.resolveSlug(poll);
-    if (moved) permanentRedirect(moved.path);
+    const moved = await getMovedPath(poll);
+    if (moved) permanentRedirect(moved);
     notFound();
   }
   const { view, history, args } = data;
