@@ -28,6 +28,13 @@
   the Engine test databases stay empty. Checked with the CLI on a fresh database: 160 polls, and a
   second push changes nothing.
 
+- First live build failed on Vercel: prerendering all 160 poll pages from the US build machines
+  (database in Ireland) hit the 50 s "use cache" limit. The poll route now prebuilds 20 star polls
+  and renders the rest on first visit (Interface's page, changed by the Lead for the join-up).
+- For other streams: Daily Ballot cron failed on 3 Dec inserting `ballot_candidates` (Clerk);
+  the engine clock calls `new Date()` outside a cache during prerender (Engine, logs only);
+  a missing poll returns 200 instead of 404 (Interface).
+
 ## Next (phase 2, join up)
 - After the seed deploys: GOATS_DATA=live in Vercel (Production and Preview), redeploy.
 - Connect republicofgoats.com in Vercel, then set it as the Inngest integration's production domain;
